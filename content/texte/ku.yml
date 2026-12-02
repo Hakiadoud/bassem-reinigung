@@ -1,0 +1,172 @@
+sprache_name: Kurdî (Kurmancî)
+sprache_kurz: KU
+richtung: ltr
+
+meta:
+  titel: Bassem Reinigung – Karûbarên paqijkirinê li Norderstedt û bakurê Hamburgê
+  beschreibung: Paqijkirina xanî, ofîs, derenceyan û pencereyan li Norderstedt, bakurê Hamburgê û derdorê. Pêşniyarek taybet bi WhatsApp an telefonê. Ji 65 salî û pê ve %10 daxistin.
+
+ui:
+  menue: Menû
+  schliessen: Bigire
+  sprache_waehlen: Ziman hilbijêre
+  anrufen: Telefon bike
+  whatsapp: WhatsApp
+  email: E-name
+  whatsapp_nachricht: Silav Bassem Reinigung, ez dixwazim li ser karûbarê paqijkirinê agahî bistînim.
+  zum_inhalt: Here naverokê
+  ort_zeile: Norderstedt û derdor
+  whatsapp_leistung: "Silav Bassem Reinigung, ez bi vê karûbarê re eleqedar im: {leistung}."
+  alle_orte: Hemû cih
+  symbolbild_hinweis: Wêneya nimûne
+  tage:
+    mo-fr: Duşem–În
+    sa: Şemî
+    so: Yekşem
+  geschlossen: girtî
+  uhr: ""
+  rechtstexte_hinweis: Agahiyên weşanger (Impressum) û polîtîkaya nepeniyê bi almanî hene.
+
+nav:
+  leistungen: Karûbar
+  senioren: Ji bo kalan
+  ablauf: Çawa dixebite
+  gebiet: Herêma kar
+  faq: Pirs
+  kontakt: Têkilî
+
+hero:
+  oberzeile: Karûbarên paqijkirinê li Norderstedt û derdorê
+  titel: Paqijiya ku dilê we xweş dike.
+  text: Ji bo mal û cihê karê we – carekê an bi rêkûpêk, bi baldarî û pêbawerî. Ji me re binivîsin, em ê pêşniyarek li gorî hewcedariya we ji we re bişînin.
+  button_haupt: Bi WhatsApp pêşniyar bixwazin
+  button_zweit: Niha telefon bikin
+  badge: Daxistin ji 65 salî û pê ve
+  merkmale:
+    - Carekê an bi rêkûpêk
+    - Ji saetê {preis} € û pê ve
+    - Kesek sabit ji bo têkiliyê
+    - Ji 65 salî %10 daxistin
+
+leistungen_bereich:
+  oberzeile: Karûbarên me
+  titel: Her der paqij – ji pencereyê heta derenceyan
+  text: Em xanî, mal, ofîs û cihên hevpar paqij dikin. Ji me re bêjin hûn çi hewce dikin – em qada karê li gorî we diyar dikin.
+  anfragen: Bipirsin
+
+leistungen:
+  - id: wohnung
+    titel: Paqijkirina xanî û malê
+    text: Malek xweş û rêkûpêk bê westandina we – carekê an bi demên sabit.
+    punkte:
+      - Metbex, serşok û odeyên rûniştinê
+      - Erd, rûxar û rakirina tozê
+      - Heftane, her du hefteyan an li gorî hewcedariyê
+  - id: buero
+    titel: Paqijkirina birêkûpêk û ya ofîsan
+    text: Cihên karê yên paqij ku karmend û xerîdar bi dilxweşî dikevinê.
+    punkte:
+      - Ofîs, muayenexane û cihên karsaziyê
+      - Destavxane û metbex
+      - Paqijkirin li derveyî demên karê we gengaz e
+  - id: treppenhaus
+    titel: Paqijkirina derenceyan
+    text: Wêneya yekem a avahiya we – rêkûpêk ji bo kirêdar, xwedî û mêvanan.
+    punkte:
+      - Derence, navbend û destgir
+      - Deriyê ketinê û qutiyên postê
+      - Demên sabit ji bo rêveberiyên xaniyan
+  - id: fenster
+    titel: Paqijkirina pencere û camê
+    text: Dîtineke zelal û ronahiyeke zêdetir – bê şop ji bo mal, ofîs û vîtrînan.
+    punkte:
+      - Pencere, çarçove û lêvên pencereyan
+      - Deriyên camî û rûxarên camî
+      - Vîtrînên dikanan
+  - id: grund
+    titel: Paqijkirina bingehîn, dawîn û ya barkirinê
+    text: Bi hûrgilî heta quncikan – ji bo berî ketina malê an radestkirina xanî.
+    punkte:
+      - Paqijkirin dema ketin û derketina ji malê
+      - Paqijkirina dawîn ji bo radestkirina xanî
+      - Paqijkirina bingehîn a xurt li gorî peymanê
+  - id: spezial
+    titel: Paqijkirina xalî, mobîlyayên nerm û piştî avakirinê
+    text: Ji bo rewşên taybet – da ku ode piştî nûkirinê an karanîna giran dîsa teze bin.
+    punkte:
+      - Xalî û xalîçeyên erdê
+      - Mobîlyayên nerm
+      - Paqijkirin piştî nûkirinê
+
+preis:
+  zeile: "Ji saetê {preis} € û pê ve"
+  hinweis: "Bihaya rastîn li gorî cure û mezinahiya paqijkirinê tê diyarkirin. Hûn berê pêşniyarek taybet û bê mecbûrî distînin."
+
+senioren:
+  oberzeile: Pêşniyarek ji dil
+  titel: Ji bo kesên 65 salî û mezintir %10 daxistin
+  text: Em dixwazin ku kesên temenmezin jî li Norderstedt û derdorê di mala xwe de bi tevahî rehet bin. Ji ber vê yekê xerîdarên 65 salî û mezintir %10 daxistin li ser paqijkirinê distînin.
+  hinweis: Tenê dema ku hûn bi me re têkilî datînin vê pêşniyarê bibîr bînin – bi telefonê jî dibe. Endamên malbatê jî dikarin li şûna we bi me re têkilî daynin.
+  button: Niha telefon bikin
+
+ablauf:
+  oberzeile: Ew qas hêsan e
+  titel: Bi sê gavan ber bi maleke paqij
+  schritte:
+    - titel: Bi me re têkilî daynin
+      text: Bi WhatsApp ji me re binivîsin an telefon bikin. Bi kurtî bêjin çi divê were paqijkirin – wêne jî dikarin bişînin.
+    - titel: Pêşniyara xwe bistînin
+      text: Hûn pêşniyarek taybet distînin. Heke pêwîst be, em berê li cih li odeyan dinêrin.
+    - titel: Kêfa paqijiyê bikin
+      text: Em di dema lihevkirî de paqij dikin – carekê an bi rêkûpêk.
+
+vorteile:
+  oberzeile: Çima Bassem Reinigung
+  titel: Bi baldarî, pêbawer û nêzîk
+  punkte:
+    - titel: Kesek sabit ji bo têkiliyê
+      text: Hûn her tim bi heman kesî re diaxivin – bê navenda telefonê û bê dorpêç.
+    - titel: Peymana zelal
+      text: Berî destpêkê hûn tam dizanin çi dê were paqijkirin û çiqas dike.
+    - titel: Demên nerm
+      text: Ji Duşemê heta Şemiyê, carekê an bi demên sabit – li gorî rojên we.
+    - titel: Heta hûrgiliyê baldar
+      text: Em bi rêk û baldarî dixebitin, da ku hûn bi encamê bawer bin.
+
+gebiet:
+  oberzeile: Herêma kar
+  titel: Li Norderstedt û derdorê di xizmeta we de ne
+  text: Em li Norderstedt, li bakurê Hamburgê û li cihên derdora Norderstedt paqij dikin.
+  hinweis: Cihê we ne di lîsteyê de ye? Tenê bipirsin – em gelek caran çareyekê dibînin.
+  google_link: Bassem Reinigung li ser Google Maps
+
+faq_bereich:
+  oberzeile: Pirsên pir tên pirsîn
+  titel: Baş e ku hûn bizanin
+
+faq:
+  - frage: Paqijkirin çiqas dike?
+    antwort: Bihaya paqijkirina me ji saetê {preis} € û pê ve ye. Bihaya rastîn bi mezinahî, rewş û caran ve girêdayî ye – ji ber vê yekê em berê pêşniyarek taybet û bê mecbûrî ji we re dişînin. Ji 65 salî û pê ve hûn herweha %10 daxistin distînin. Bi kurtî ji me re binivîsin çi divê were paqijkirin, bi çend wêneyan çêtir e.
+  - frage: Hûn carekê an bi rêkûpêk paqij dikin?
+    antwort: Herdu jî. Em karên yekcarî dikin, mînak dema barkirinê, û paqijkirina birêkûpêk jî – heftane, her du hefteyan an mehane.
+  - frage: Ez çawa daxistina kalan distînim?
+    antwort: Heke hûn 65 salî an mezintir in, ji kerema xwe dema têkiliyê vê bêjin. Wê demê hûn %10 daxistin li ser paqijkirinê distînin.
+  - frage: Divê ez di dema paqijkirinê de li malê bim?
+    antwort: Ne mecbûr e. Em vê bi we re li hev dikin – mînak bi radestkirina mifteyê ya lihevkirî ji bo paqijkirina birêkûpêk.
+  - frage: Hûn ji bo rêveberiyên xaniyan û şirketan jî dixebitin?
+    antwort: Erê. Em derence, ofîs, muayenexane û cihên karsaziyê paqij dikin – heke hûn bixwazin bi demên sabit.
+
+kontakt:
+  oberzeile: Têkilî
+  titel: Niha bê mecbûrî pêşniyar bixwazin
+  text: Riya herî bilez a gihîştina me WhatsApp an telefon e. Em ê di zûtirîn dem de bersiva we bidin.
+  inhaber: Xwedî
+  zeiten_titel: Demên gihîştinê
+  adresse_titel: Navnîşan
+
+footer:
+  slogan: Bi hûrgilî. Pêbawer. Paqij.
+  impressum: Agahiyên weşanger
+  datenschutz: Nepenîtiya daneyan
+  rechte: Hemû maf parastî ne.
+  bilder_hinweis: Wêneyên vê malperê wêneyên nimûne ne.

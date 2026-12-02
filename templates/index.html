@@ -1,0 +1,247 @@
+{% extends "base.html" %}
+{% from "icons.html" import icon, whatsapp %}
+{% macro picture(img, alt, sizes, cls="", eager=False) -%}
+{% if img %}<img class="{{ cls }}" src="{{ root }}{{ img.src }}" srcset="{{ img.srcset | replace('{root}', root) }}" sizes="{{ sizes }}" width="{{ img.width }}" height="{{ img.height }}" alt="{{ alt }}"{% if eager %} fetchpriority="high"{% else %} loading="lazy" decoding="async"{% endif %}>{% endif %}
+{%- endmacro %}
+
+{% block head %}
+<script type="application/ld+json">
+{{ {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": site_url ~ "/#firma",
+  "name": firma.firmenname,
+  "description": t.meta.beschreibung,
+  "url": canonical,
+  "telephone": firma.telefon_international,
+  "email": firma.email,
+  "image": site_url ~ "/" ~ og_image,
+  "logo": site_url ~ "/assets/img/logo/icon-512.png",
+  "founder": {"@type": "Person", "name": firma.inhaber},
+  "address": {"@type": "PostalAddress", "streetAddress": firma.strasse, "postalCode": firma.plz, "addressLocality": firma.ort, "addressCountry": "DE"},
+  "areaServed": firma.einsatzgebiet | map("string") | list,
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": firma.oeffnungszeiten[0].von, "closes": firma.oeffnungszeiten[0].bis},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": firma.oeffnungszeiten[1].von, "closes": firma.oeffnungszeiten[1].bis}
+  ],
+  "hasMap": firma.google_profil,
+  "sameAs": [firma.google_profil],
+  "knowsLanguage": sprachen,
+  "priceRange": ("ab " ~ firma.preis_ab_stunde ~ " € pro Stunde") if firma.preis_ab_stunde else none
+} | tojson }}
+</script>
+{% endblock %}
+
+{% block main %}
+{% set preis = firma.preis_ab_stunde | string if firma.preis_ab_stunde else '' %}
+{# ------------------------------------------------------------ HERO -- #}
+<section class="hero">
+  <div class="wrap hero__in">
+    <div class="hero__text reveal">
+      <p class="pill">{{ icon("pin") }} {{ t.hero.oberzeile }}</p>
+      <h1 class="hero__title">{{ t.hero.titel }}<span class="spark" aria-hidden="true">{{ icon("stern") }}</span></h1>
+      <p class="hero__lead">{{ t.hero.text }}</p>
+      <div class="hero__cta">
+        <a class="btn btn--lime btn--lg" href="https://wa.me/{{ firma.whatsapp_nummer }}?text={{ t.ui.whatsapp_nachricht | urlencode_text }}" target="_blank" rel="noopener">{{ whatsapp() }}<span>{{ t.hero.button_haupt }}</span></a>
+        <a class="btn btn--ghost btn--lg" href="tel:{{ firma.telefon_international }}">{{ icon("telefon") }}<span>{{ t.hero.button_zweit }}</span></a>
+      </div>
+      <ul class="ticks">
+        {% for m in t.hero.merkmale %}{% if '{preis}' not in m or preis %}<li>{{ icon("check") }}{{ m | replace('{preis}', preis) }}</li>{% endif %}{% endfor %}
+      </ul>
+    </div>
+    <div class="hero__media reveal">
+      <div class="hero__frame">
+        {{ picture(bilder.titel, t.hero.titel ~ " – " ~ t.ui.symbolbild_hinweis, "(min-width: 900px) 46vw, 100vw", "hero__img", True) }}
+      </div>
+      <a class="hero__badge" href="#senioren">
+        <span class="hero__badge-heart">{{ icon("herz") }}</span>
+        <span><strong>{{ firma.senioren_rabatt_prozent }} %</strong><small>{{ t.hero.badge }}</small></span>
+      </a>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60C240 100 480 100 720 70S1200 0 1440 30V90H0Z"/></svg>
+</section>
+
+{# ------------------------------------------------------- LEISTUNGEN -- #}
+<section class="section" id="leistungen">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="eyebrow">{{ t.leistungen_bereich.oberzeile }}</p>
+      <h2>{{ t.leistungen_bereich.titel }}</h2>
+      <p class="section__lead">{{ t.leistungen_bereich.text }}</p>
+      {% if preis %}
+      <div class="price">
+        <span class="price__tag">{{ icon("stern") }}<strong>{{ t.preis.zeile | replace('{preis}', preis) }}</strong></span>
+        <span class="price__note">{{ t.preis.hinweis }}</span>
+      </div>
+      {% endif %}
+    </header>
+    <div class="cards">
+      {% for l in leistungen %}
+      <article class="card reveal">
+        <div class="card__media">
+          {{ picture(l.img, l.titel ~ " – " ~ t.ui.symbolbild_hinweis, "(min-width: 1100px) 360px, (min-width: 700px) 45vw, 100vw") }}
+          <span class="card__icon">{{ icon(l.icon) }}</span>
+        </div>
+        <div class="card__body">
+          <h3>{{ l.titel }}</h3>
+          <p>{{ l.text }}</p>
+          <ul class="ticks ticks--small">
+            {% for p in l.punkte %}<li>{{ icon("check") }}{{ p }}</li>{% endfor %}
+          </ul>
+          <a class="card__link" href="https://wa.me/{{ firma.whatsapp_nummer }}?text={{ t.ui.whatsapp_leistung | replace('{leistung}', l.titel) | urlencode_text }}" target="_blank" rel="noopener">{{ t.leistungen_bereich.anfragen }} {{ icon("pfeil", "ico ico--s flip") }}</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{# --------------------------------------------------------- SENIOREN -- #}
+<section class="senior" id="senioren">
+  <div class="wrap senior__in reveal">
+    <div class="senior__badge" aria-hidden="true">
+      <span class="senior__heart">{{ icon("herz") }}</span>
+      <span class="senior__num">{{ firma.senioren_rabatt_prozent }}<small>%</small></span>
+      <span class="senior__age">{{ firma.senioren_ab_alter }}+</span>
+    </div>
+    <div class="senior__text">
+      <p class="eyebrow eyebrow--light">{{ t.senioren.oberzeile }}</p>
+      <h2>{{ t.senioren.titel }}</h2>
+      <p>{{ t.senioren.text }}</p>
+      <p class="senior__note">{{ t.senioren.hinweis }}</p>
+      <div class="senior__cta">
+        <a class="btn btn--lime btn--lg" href="tel:{{ firma.telefon_international }}">{{ icon("telefon") }}<span>{{ t.senioren.button }}</span></a>
+        <a class="senior__tel" href="tel:{{ firma.telefon_international }}" dir="ltr">{{ firma.telefon_anzeige }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# ----------------------------------------------------------- ABLAUF -- #}
+<section class="section section--mint" id="ablauf">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="eyebrow">{{ t.ablauf.oberzeile }}</p>
+      <h2>{{ t.ablauf.titel }}</h2>
+    </header>
+    <ol class="steps">
+      {% set step_icons = ["chat", "liste", "stern"] %}
+      {% for s in t.ablauf.schritte %}
+      <li class="step reveal">
+        <span class="step__num">{{ loop.index }}</span>
+        <span class="step__icon">{{ icon(step_icons[loop.index0] if loop.index0 < 3 else "check") }}</span>
+        <h3>{{ s.titel }}</h3>
+        <p>{{ s.text }}</p>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+{# --------------------------------------------------------- VORTEILE -- #}
+<section class="section">
+  <div class="wrap split">
+    <div class="split__media reveal">
+      {{ picture(bilder.vorteile, t.vorteile.titel ~ " – " ~ t.ui.symbolbild_hinweis, "(min-width: 900px) 40vw, 100vw", "split__img") }}
+    </div>
+    <div class="split__text">
+      <header class="section__head section__head--start reveal">
+        <p class="eyebrow">{{ t.vorteile.oberzeile }}</p>
+        <h2>{{ t.vorteile.titel }}</h2>
+      </header>
+      <ul class="benefits">
+        {% set b_icons = ["person", "liste", "kalender", "stern"] %}
+        {% for v in t.vorteile.punkte %}
+        <li class="benefit reveal">
+          <span class="benefit__icon">{{ icon(b_icons[loop.index0] if loop.index0 < 4 else "check") }}</span>
+          <div><h3>{{ v.titel }}</h3><p>{{ v.text }}</p></div>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+{# ----------------------------------------------------------- GEBIET -- #}
+<section class="section section--mint" id="gebiet">
+  <div class="wrap area">
+    <div class="area__text reveal">
+      <p class="eyebrow">{{ t.gebiet.oberzeile }}</p>
+      <h2>{{ t.gebiet.titel }}</h2>
+      <p class="section__lead">{{ t.gebiet.text }}</p>
+      <ul class="chips">
+        {% for o in firma.einsatzgebiet %}<li>{{ icon("pin") }}{{ o }}</li>{% endfor %}
+      </ul>
+      <p class="area__hint">{{ t.gebiet.hinweis }}</p>
+      <a class="textlink" href="{{ firma.google_profil }}" target="_blank" rel="noopener">{{ icon("pin") }} {{ t.gebiet.google_link }} {{ icon("pfeil", "ico ico--s flip") }}</a>
+    </div>
+    <div class="area__map reveal" aria-hidden="true">
+      <svg viewBox="0 0 400 400" class="radar">
+        <circle cx="200" cy="200" r="190" class="radar__ring radar__ring--3"/>
+        <circle cx="200" cy="200" r="130" class="radar__ring radar__ring--2"/>
+        <circle cx="200" cy="200" r="70" class="radar__ring radar__ring--1"/>
+        {% set pos = [[200,200],[205,330],[240,118],[88,165],[305,245],[105,88],[215,40],[335,80]] %}
+        {% for o in firma.einsatzgebiet %}
+        {% set p = pos[loop.index0] if loop.index0 < pos|length else [200 + loop.index0 * 7, 360] %}
+        <g class="radar__pt{% if loop.first %} radar__pt--main{% endif %}" transform="translate({{ p[0] }} {{ p[1] }})">
+          <circle r="{{ 11 if loop.first else 6 }}"/>
+          <text y="{{ -18 if loop.first else -12 }}" text-anchor="middle">{{ o }}</text>
+        </g>
+        {% endfor %}
+      </svg>
+    </div>
+  </div>
+</section>
+
+{# -------------------------------------------------------------- FAQ -- #}
+<section class="section" id="faq">
+  <div class="wrap wrap--narrow">
+    <header class="section__head reveal">
+      <p class="eyebrow">{{ t.faq_bereich.oberzeile }}</p>
+      <h2>{{ t.faq_bereich.titel }}</h2>
+    </header>
+    <div class="faq">
+      {% for f in t.faq %}
+      <details class="faq__item reveal"{% if loop.first %} open{% endif %}>
+        <summary>{{ f.frage }}{{ icon("chevron", "ico faq__chev") }}</summary>
+        <p>{{ f.antwort | replace('{preis}', preis) }}</p>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{# ----------------------------------------------------------- KONTAKT -- #}
+<section class="contact" id="kontakt">
+  <div class="wrap contact__in reveal">
+    <div class="contact__main">
+      <p class="eyebrow eyebrow--light">{{ t.kontakt.oberzeile }}</p>
+      <h2>{{ t.kontakt.titel }}</h2>
+      <p>{{ t.kontakt.text }}</p>
+      <div class="contact__buttons">
+        <a class="btn btn--lime btn--lg" href="https://wa.me/{{ firma.whatsapp_nummer }}?text={{ t.ui.whatsapp_nachricht | urlencode_text }}" target="_blank" rel="noopener">{{ whatsapp() }}<span>{{ t.ui.whatsapp }}</span></a>
+        <a class="btn btn--white btn--lg" href="tel:{{ firma.telefon_international }}">{{ icon("telefon") }}<span dir="ltr">{{ firma.telefon_anzeige }}</span></a>
+      </div>
+      <a class="contact__mail" href="mailto:{{ firma.email }}">{{ icon("mail") }} {{ firma.email }}</a>
+    </div>
+    <dl class="contact__info">
+      <div>
+        <dt>{{ icon("uhr") }} {{ t.kontakt.zeiten_titel }}</dt>
+        {% for z in firma.oeffnungszeiten %}
+        <dd><span>{{ t.ui.tage[z.tage] }}</span><span dir="ltr">{{ z.von }}–{{ z.bis }}{% if t.ui.uhr %} {{ t.ui.uhr }}{% endif %}</span></dd>
+        {% endfor %}
+        <dd><span>{{ t.ui.tage.so }}</span><span>{{ t.ui.geschlossen }}</span></dd>
+      </div>
+      <div>
+        <dt>{{ icon("pin") }} {{ t.kontakt.adresse_titel }}</dt>
+        <dd class="contact__addr"><bdi>{{ firma.firmenname }}</bdi><br><bdi>{{ firma.strasse }}</bdi><br><bdi dir="ltr">{{ firma.plz }} {{ firma.ort }}</bdi></dd>
+      </div>
+      <div>
+        <dt>{{ icon("person") }} {{ t.kontakt.inhaber }}</dt>
+        <dd class="contact__addr">{{ firma.inhaber }}</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+{% endblock %}

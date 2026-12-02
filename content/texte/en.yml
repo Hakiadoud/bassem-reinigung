@@ -1,0 +1,172 @@
+sprache_name: English
+sprache_kurz: EN
+richtung: ltr
+
+meta:
+  titel: Bassem Reinigung – Cleaning services in Norderstedt & North Hamburg
+  beschreibung: Apartment, office, stairwell and window cleaning in Norderstedt, North Hamburg and the surrounding area. Personal quote via WhatsApp or phone. 10 % senior discount from 65.
+
+ui:
+  menue: Menu
+  schliessen: Close
+  sprache_waehlen: Choose language
+  anrufen: Call
+  whatsapp: WhatsApp
+  email: Email
+  whatsapp_nachricht: Hello Bassem Reinigung, I am interested in a cleaning service.
+  zum_inhalt: Skip to content
+  ort_zeile: Norderstedt & surrounding area
+  whatsapp_leistung: "Hello Bassem Reinigung, I am interested in: {leistung}."
+  alle_orte: All areas
+  symbolbild_hinweis: Illustrative image
+  tage:
+    mo-fr: Mon–Fri
+    sa: Sat
+    so: Sun
+  geschlossen: closed
+  uhr: ""
+  rechtstexte_hinweis: The legal notice (Impressum) and privacy policy are available in German.
+
+nav:
+  leistungen: Services
+  senioren: Senior offer
+  ablauf: How it works
+  gebiet: Service area
+  faq: FAQ
+  kontakt: Contact
+
+hero:
+  oberzeile: Cleaning services in Norderstedt & surrounding area
+  titel: Clean spaces you'll love.
+  text: For your home and your business premises – one-off or regular, careful and reliable. Send us a message and you will receive a personal quote.
+  button_haupt: Get a quote via WhatsApp
+  button_zweit: Call now
+  badge: Senior discount from 65
+  merkmale:
+    - One-off or regular
+    - From €{preis} per hour
+    - Fixed contact person
+    - 10 % off from age 65
+
+leistungen_bereich:
+  oberzeile: Our services
+  titel: Everything clean – from windows to stairwells
+  text: We clean apartments, houses, offices and shared areas. Tell us what you need – we adapt the scope to your requirements.
+  anfragen: Enquire
+
+leistungen:
+  - id: wohnung
+    titel: Apartment and household cleaning
+    text: A well-kept home without any effort on your part – one-off or on a regular schedule.
+    punkte:
+      - Kitchen, bathroom and living areas
+      - Floors, surfaces and dusting
+      - weekly, every two weeks or as needed
+  - id: buero
+    titel: Maintenance and office cleaning
+    text: Clean workplaces that staff and customers are happy to walk into.
+    punkte:
+      - Offices, practices and business premises
+      - Sanitary and kitchen areas
+      - Cleaning outside your working hours possible
+  - id: treppenhaus
+    titel: Stairwell cleaning
+    text: The first impression of your building – well kept for tenants, owners and visitors.
+    punkte:
+      - Stairs, landings and handrails
+      - Entrance area and mailboxes
+      - fixed intervals for property managers
+  - id: fenster
+    titel: Window and glass cleaning
+    text: Clear views and more light – streak-free for homes, offices and shop windows.
+    punkte:
+      - Windows, frames and window sills
+      - Glass doors and glass surfaces
+      - Shop windows for businesses
+  - id: grund
+    titel: Deep, final and move-out cleaning
+    text: Thorough into every corner – ideal before moving in or for the apartment handover.
+    punkte:
+      - Cleaning when moving in or out
+      - Final cleaning for the apartment handover
+      - intensive deep cleaning by arrangement
+  - id: spezial
+    titel: Carpet, upholstery and post-construction cleaning
+    text: For special cases – so rooms look fresh again after renovation or heavy use.
+    punkte:
+      - Carpets and fitted carpets
+      - Upholstered furniture
+      - Final cleaning after renovation
+
+preis:
+  zeile: "From €{preis} per hour"
+  hinweis: "The exact price depends on the type and scope of the cleaning. You will receive a personal, non-binding quote in advance."
+
+senioren:
+  oberzeile: An offer from the heart
+  titel: 10 % discount for seniors aged 65 and over
+  text: We want older people in Norderstedt and the surrounding area to feel completely at home, too. That is why customers aged 65 and over receive a 10 % discount on their cleaning.
+  hinweis: Simply mention the offer when you contact us – by phone is fine, too. Family members are also welcome to get in touch on your behalf.
+  button: Call now
+
+ablauf:
+  oberzeile: It's that easy
+  titel: Three steps to a clean home
+  schritte:
+    - titel: Get in touch
+      text: Send us a WhatsApp message or give us a call. Tell us briefly what needs cleaning – photos are welcome.
+    - titel: Receive your quote
+      text: You will get a personal quote. If needed, we take a look at the rooms on site first.
+    - titel: Enjoy the clean
+      text: We clean on the agreed date – one-off or regularly.
+
+vorteile:
+  oberzeile: Why Bassem Reinigung
+  titel: Careful, reliable and personal
+  punkte:
+    - titel: Personal contact
+      text: You always have the same contact person – no call centre, no detours.
+    - titel: Clear agreements
+      text: Before we start, you know exactly what will be cleaned and what it costs.
+    - titel: Flexible appointments
+      text: Monday to Saturday, one-off or on a fixed schedule – to suit your day.
+    - titel: Thorough down to the detail
+      text: We work systematically and carefully, so you can rely on the result.
+
+gebiet:
+  oberzeile: Service area
+  titel: Here for you in Norderstedt and the surrounding area
+  text: We clean in Norderstedt, in the north of Hamburg and in the towns around Norderstedt.
+  hinweis: Your town is not listed? Just ask – we can often find a solution.
+  google_link: Bassem Reinigung on Google Maps
+
+faq_bereich:
+  oberzeile: Frequently asked questions
+  titel: Good to know
+
+faq:
+  - frage: How much does a cleaning cost?
+    antwort: Our cleaning costs from €{preis} per hour. The exact price depends on size, condition and frequency – that is why you receive a personal, non-binding quote in advance. Customers aged 65 and over also get a 10 % discount. Just tell us briefly what needs cleaning, ideally with a few photos.
+  - frage: Do you clean once or regularly?
+    antwort: Both. We take on one-off jobs, for example when you move, as well as regular cleaning – weekly, every two weeks or monthly.
+  - frage: How do I get the senior discount?
+    antwort: If you are 65 or older, please mention it when you contact us. You will then receive a 10 % discount on the cleaning.
+  - frage: Do I have to be at home during the cleaning?
+    antwort: Not necessarily. We agree on this together with you – for example with an arranged key handover for regular cleaning.
+  - frage: Do you also work for property managers and companies?
+    antwort: Yes. We clean stairwells, offices, practices and business premises – at fixed intervals if you wish.
+
+kontakt:
+  oberzeile: Contact
+  titel: Request a non-binding quote now
+  text: The fastest way to reach us is via WhatsApp or phone. We will get back to you as soon as possible.
+  inhaber: Owner
+  zeiten_titel: Availability
+  adresse_titel: Address
+
+footer:
+  slogan: Thorough. Reliable. Clean.
+  impressum: Legal notice
+  datenschutz: Privacy policy
+  rechte: All rights reserved.
+  bilder_hinweis: The photos on this website are illustrative images.

@@ -1,0 +1,120 @@
+{% from "icons.html" import icon, whatsapp %}
+{% set home = root ~ path_for(lang if seite == "start" else haupt) %}
+{% set wa_link = "https://wa.me/" ~ firma.whatsapp_nummer ~ "?text=" ~ (t.ui.whatsapp_nachricht | urlencode_text) %}
+{% set tel_link = "tel:" ~ firma.telefon_international %}
+<!DOCTYPE html>
+<html lang="{{ lang }}" dir="{{ t.richtung }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ t.meta.titel }}{% endblock %}</title>
+<meta name="description" content="{% block description %}{{ t.meta.beschreibung }}{% endblock %}">
+{% if not firma.suchmaschinen_erlauben or seite == "404" %}<meta name="robots" content="noindex, nofollow">
+{% endif %}
+<link rel="canonical" href="{{ canonical }}">
+{% if seite == "start" %}
+{% for s in sprachen %}<link rel="alternate" hreflang="{{ s }}" href="{{ site_url }}/{{ path_for(s) }}">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ site_url }}/">
+{% endif %}
+<meta name="theme-color" content="#0B3D1F">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ firma.firmenname }}">
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:description" content="{{ self.description() }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:locale" content="{{ lang }}">
+{% if og_image %}<meta property="og:image" content="{{ site_url }}/{{ og_image }}">
+{% endif %}
+<link rel="icon" href="{{ root }}assets/img/logo/Bassem_Icon_App_gruen.svg" type="image/svg+xml">
+<link rel="icon" href="{{ root }}assets/img/logo/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="{{ root }}assets/img/logo/apple-touch-icon.png">
+<link rel="manifest" href="{{ root }}site.webmanifest">
+{% if t.richtung == "rtl" %}<link rel="preload" href="{{ root }}assets/fonts/tajawal-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+{% else %}<link rel="preload" href="{{ root }}assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+{% endif %}
+<link rel="stylesheet" href="{{ root }}assets/css/style.css">
+<script>document.documentElement.classList.add("js")</script>
+{% block head %}{% endblock %}
+</head>
+<body class="seite-{{ seite }}">
+<a class="skip" href="#inhalt">{{ t.ui.zum_inhalt }}</a>
+
+<div class="topbar">
+  <div class="wrap topbar__in">
+    <span class="topbar__item">{{ icon("pin") }} {{ t.ui.ort_zeile }}</span>
+    <span class="topbar__item topbar__hours">{{ icon("uhr") }}
+      {% for z in firma.oeffnungszeiten %}{{ t.ui.tage[z.tage] }} <bdi dir="ltr">{{ z.von }}–{{ z.bis }}</bdi>{% if not loop.last %} · {% endif %}{% endfor %}
+    </span>
+    <a class="topbar__item topbar__tel" href="{{ tel_link }}" dir="ltr">{{ icon("telefon") }} {{ firma.telefon_anzeige }}</a>
+  </div>
+</div>
+
+<header class="header" id="kopf">
+  <div class="wrap header__in">
+    <a class="logo" href="{{ home }}" aria-label="{{ firma.firmenname }} – Start">
+      <img src="{{ root }}assets/img/logo/Bassem_Logo_horizontal.svg" width="1195" height="340" alt="{{ firma.firmenname }}">
+    </a>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="{{ home }}#leistungen">{{ t.nav.leistungen }}</a></li>
+        <li><a href="{{ home }}#senioren">{{ t.nav.senioren }}</a></li>
+        <li><a href="{{ home }}#ablauf">{{ t.nav.ablauf }}</a></li>
+        <li><a href="{{ home }}#gebiet">{{ t.nav.gebiet }}</a></li>
+        <li><a href="{{ home }}#faq">{{ t.nav.faq }}</a></li>
+        <li><a href="{{ home }}#kontakt">{{ t.nav.kontakt }}</a></li>
+      </ul>
+    </nav>
+    <div class="header__tools">
+      <details class="lang">
+        <summary aria-label="{{ t.ui.sprache_waehlen }}">{{ icon("globus") }}<span>{{ t.sprache_kurz }}</span>{{ icon("chevron", "ico ico--s") }}</summary>
+        <ul class="lang__list">
+          {% for s in sprachen %}
+          <li><a href="{{ root }}{{ path_for(s) }}" hreflang="{{ s }}" lang="{{ s }}"{% if s == lang and seite == "start" %} aria-current="page"{% endif %}>{{ texte_alle[s].sprache_name }}</a></li>
+          {% endfor %}
+        </ul>
+      </details>
+      <a class="btn btn--dark btn--sm header__call" href="{{ tel_link }}">{{ icon("telefon") }}<span>{{ t.ui.anrufen }}</span></a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav" data-open="{{ t.ui.menue }}" data-close="{{ t.ui.schliessen }}">
+        {{ icon("menue") }}<span class="sr">{{ t.ui.menue }}</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="inhalt">
+{% block main %}{% endblock %}
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <div class="footer__brand">
+      <img src="{{ root }}assets/img/logo/Bassem_Logo_horizontal_weiss.svg" width="1195" height="340" alt="{{ firma.firmenname }}" loading="lazy">
+      <p class="footer__slogan">{{ t.footer.slogan }}</p>
+    </div>
+    <div class="footer__col">
+      <p><strong><bdi>{{ firma.firmenname }}</bdi></strong><br><bdi>{{ firma.strasse }}</bdi><br><bdi dir="ltr">{{ firma.plz }} {{ firma.ort }}</bdi></p>
+    </div>
+    <div class="footer__col">
+      <p><a href="{{ tel_link }}" dir="ltr">{{ firma.telefon_anzeige }}</a><br>
+      <a href="mailto:{{ firma.email }}" dir="ltr">{{ firma.email }}</a></p>
+    </div>
+    <nav class="footer__col footer__links" aria-label="Rechtliches">
+      <a href="{{ root }}impressum/" lang="de">{{ t.footer.impressum }}</a>
+      <a href="{{ root }}datenschutz/" lang="de">{{ t.footer.datenschutz }}</a>
+    </nav>
+  </div>
+  <div class="wrap footer__bottom">
+    <span>© {{ jahr }} {{ firma.firmenname }}. {{ t.footer.rechte }}</span>
+    <span>{{ t.footer.bilder_hinweis }}</span>
+    {% if t.ui.rechtstexte_hinweis %}<span>{{ t.ui.rechtstexte_hinweis }}</span>{% endif %}
+  </div>
+</footer>
+
+<div class="mobilebar" aria-label="{{ t.nav.kontakt }}">
+  <a class="mobilebar__btn mobilebar__btn--call" href="{{ tel_link }}">{{ icon("telefon") }}<span>{{ t.ui.anrufen }}</span></a>
+  <a class="mobilebar__btn mobilebar__btn--wa" href="{{ wa_link }}" target="_blank" rel="noopener">{{ whatsapp() }}<span>{{ t.ui.whatsapp }}</span></a>
+</div>
+
+<script src="{{ root }}assets/js/main.js" defer></script>
+</body>
+</html>

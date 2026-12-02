@@ -1,0 +1,172 @@
+sprache_name: Français
+sprache_kurz: FR
+richtung: ltr
+
+meta:
+  titel: Bassem Reinigung – Services de nettoyage à Norderstedt et au nord de Hambourg
+  beschreibung: Nettoyage d'appartements, de bureaux, de cages d'escalier et de vitres à Norderstedt, au nord de Hambourg et dans les environs. Devis personnalisé par WhatsApp ou par téléphone. 10 % de réduction pour les seniors dès 65 ans.
+
+ui:
+  menue: Menu
+  schliessen: Fermer
+  sprache_waehlen: Choisir la langue
+  anrufen: Appeler
+  whatsapp: WhatsApp
+  email: E-mail
+  whatsapp_nachricht: Bonjour Bassem Reinigung, je suis intéressé(e) par un service de nettoyage.
+  zum_inhalt: Aller au contenu
+  ort_zeile: Norderstedt et environs
+  whatsapp_leistung: "Bonjour Bassem Reinigung, je suis intéressé(e) par : {leistung}."
+  alle_orte: Toutes les localités
+  symbolbild_hinweis: Image d'illustration
+  tage:
+    mo-fr: Lun–Ven
+    sa: Sam
+    so: Dim
+  geschlossen: fermé
+  uhr: ""
+  rechtstexte_hinweis: Les mentions légales (Impressum) et la politique de confidentialité sont disponibles en allemand.
+
+nav:
+  leistungen: Services
+  senioren: Offre seniors
+  ablauf: Comment ça marche
+  gebiet: Zone d'intervention
+  faq: FAQ
+  kontakt: Contact
+
+hero:
+  oberzeile: Services de nettoyage à Norderstedt et environs
+  titel: La propreté qui fait du bien.
+  text: Pour votre domicile et vos locaux professionnels – ponctuellement ou régulièrement, avec soin et fiabilité. Écrivez-nous et recevez un devis personnalisé.
+  button_haupt: Devis par WhatsApp
+  button_zweit: Appeler maintenant
+  badge: Réduction seniors dès 65 ans
+  merkmale:
+    - Ponctuel ou régulier
+    - À partir de {preis} € de l'heure
+    - Interlocuteur fixe
+    - 10 % de réduction dès 65 ans
+
+leistungen_bereich:
+  oberzeile: Nos services
+  titel: Tout est propre – des fenêtres à la cage d'escalier
+  text: Nous nettoyons appartements, maisons, bureaux et parties communes. Dites-nous ce dont vous avez besoin – nous adaptons l'intervention à vos besoins.
+  anfragen: Demander
+
+leistungen:
+  - id: wohnung
+    titel: Nettoyage d'appartements et ménage
+    text: Un intérieur soigné sans effort de votre part – ponctuellement ou à un rythme fixe.
+    punkte:
+      - Cuisine, salle de bain et pièces de vie
+      - Sols, surfaces et dépoussiérage
+      - chaque semaine, toutes les deux semaines ou selon vos besoins
+  - id: buero
+    titel: Entretien régulier et nettoyage de bureaux
+    text: Des lieux de travail propres où collaborateurs et clients entrent avec plaisir.
+    punkte:
+      - Bureaux, cabinets et locaux commerciaux
+      - Sanitaires et espaces cuisine
+      - Nettoyage possible en dehors de vos heures de travail
+  - id: treppenhaus
+    titel: Nettoyage de cages d'escalier
+    text: La première impression de votre immeuble – soignée pour locataires, propriétaires et visiteurs.
+    punkte:
+      - Escaliers, paliers et rampes
+      - Hall d'entrée et boîtes aux lettres
+      - intervalles fixes pour les gestionnaires d'immeubles
+  - id: fenster
+    titel: Nettoyage de vitres et de surfaces vitrées
+    text: Une vue dégagée et plus de lumière – sans traces, pour logements, bureaux et vitrines.
+    punkte:
+      - Fenêtres, cadres et rebords
+      - Portes et surfaces vitrées
+      - Vitrines de commerces
+  - id: grund
+    titel: Grand nettoyage, nettoyage de fin de bail et de déménagement
+    text: Minutieux jusque dans les coins – idéal avant d'emménager ou pour la remise des clés.
+    punkte:
+      - Nettoyage à l'emménagement et au déménagement
+      - Nettoyage final pour la remise du logement
+      - grand nettoyage intensif sur demande
+  - id: spezial
+    titel: Nettoyage de tapis, de meubles rembourrés et de fin de chantier
+    text: Pour les cas particuliers – pour que les pièces retrouvent leur fraîcheur après des travaux ou une utilisation intensive.
+    punkte:
+      - Tapis et moquettes
+      - Meubles rembourrés
+      - Nettoyage de fin de chantier après rénovation
+
+preis:
+  zeile: "À partir de {preis} € de l'heure"
+  hinweis: "Le prix exact dépend du type et de l'ampleur du nettoyage. Vous recevez au préalable un devis personnalisé et sans engagement."
+
+senioren:
+  oberzeile: Une offre de cœur
+  titel: 10 % de réduction pour les seniors dès 65 ans
+  text: Nous souhaitons que les personnes âgées de Norderstedt et des environs se sentent pleinement bien chez elles. C'est pourquoi nos clients âgés de 65 ans et plus bénéficient de 10 % de réduction sur leur nettoyage.
+  hinweis: Il suffit de mentionner l'offre lors de votre demande – par téléphone aussi. Vos proches peuvent également nous contacter pour vous.
+  button: Appeler maintenant
+
+ablauf:
+  oberzeile: C'est très simple
+  titel: Trois étapes vers un intérieur propre
+  schritte:
+    - titel: Prenez contact
+      text: Écrivez-nous sur WhatsApp ou appelez-nous. Dites-nous brièvement ce qu'il faut nettoyer – photos bienvenues.
+    - titel: Recevez votre devis
+      text: Vous recevez un devis personnalisé. Si nécessaire, nous visitons les lieux au préalable.
+    - titel: Profitez de la propreté
+      text: Nous nettoyons à la date convenue – ponctuellement ou régulièrement.
+
+vorteile:
+  oberzeile: Pourquoi Bassem Reinigung
+  titel: Soigneux, fiable et proche de vous
+  punkte:
+    - titel: Un interlocuteur personnel
+      text: Vous avez toujours le même interlocuteur – sans centre d'appels ni détours.
+    - titel: Des accords clairs
+      text: Avant de commencer, vous savez exactement ce qui sera nettoyé et ce que cela coûte.
+    - titel: Des rendez-vous flexibles
+      text: Du lundi au samedi, ponctuellement ou à un rythme fixe – selon votre quotidien.
+    - titel: Minutieux jusqu'au moindre détail
+      text: Nous travaillons avec méthode et soin, pour que vous puissiez compter sur le résultat.
+
+gebiet:
+  oberzeile: Zone d'intervention
+  titel: À votre service à Norderstedt et dans les environs
+  text: Nous intervenons à Norderstedt, au nord de Hambourg et dans les localités autour de Norderstedt.
+  hinweis: Votre localité ne figure pas dans la liste ? Demandez-nous – nous trouvons souvent une solution.
+  google_link: Bassem Reinigung sur Google Maps
+
+faq_bereich:
+  oberzeile: Questions fréquentes
+  titel: Bon à savoir
+
+faq:
+  - frage: Combien coûte un nettoyage ?
+    antwort: Nos prestations commencent à {preis} € de l'heure. Le prix exact dépend de la surface, de l'état et de la fréquence – c'est pourquoi vous recevez au préalable un devis personnalisé et sans engagement. Dès 65 ans, vous bénéficiez en plus de 10 % de réduction. Décrivez-nous brièvement ce qu'il faut nettoyer, idéalement avec quelques photos.
+  - frage: Intervenez-vous ponctuellement ou régulièrement ?
+    antwort: Les deux. Nous assurons des interventions ponctuelles, par exemple lors d'un déménagement, ainsi que des nettoyages réguliers – chaque semaine, toutes les deux semaines ou chaque mois.
+  - frage: Comment obtenir la réduction seniors ?
+    antwort: Si vous avez 65 ans ou plus, mentionnez-le lors de votre demande. Vous bénéficierez alors de 10 % de réduction sur le nettoyage.
+  - frage: Dois-je être présent(e) pendant le nettoyage ?
+    antwort: Pas forcément. Nous en convenons ensemble – par exemple avec une remise de clés convenue pour un nettoyage régulier.
+  - frage: Travaillez-vous aussi pour des gestionnaires d'immeubles et des entreprises ?
+    antwort: Oui. Nous nettoyons cages d'escalier, bureaux, cabinets et locaux commerciaux – à intervalles fixes si vous le souhaitez.
+
+kontakt:
+  oberzeile: Contact
+  titel: Demandez un devis sans engagement
+  text: Le moyen le plus rapide de nous joindre est WhatsApp ou le téléphone. Nous vous répondrons dès que possible.
+  inhaber: Propriétaire
+  zeiten_titel: Disponibilité
+  adresse_titel: Adresse
+
+footer:
+  slogan: Minutieux. Fiable. Propre.
+  impressum: Mentions légales
+  datenschutz: Confidentialité
+  rechte: Tous droits réservés.
+  bilder_hinweis: Les photos de ce site sont des images d'illustration.

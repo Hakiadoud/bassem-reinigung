@@ -1,0 +1,493 @@
+# Konfiguration für Pages CMS (https://pagescms.org)
+# Automatisch erzeugt mit: python tools/make_pages_yml.py
+media:
+  input: assets/uploads
+  output: /assets/uploads
+content:
+- name: firma
+  label: Firmendaten & Bilder
+  type: file
+  path: content/firma.yml
+  fields:
+  - name: firmenname
+    label: Firmenname
+    type: string
+  - name: inhaber
+    label: Inhaber
+    type: string
+  - name: rechtsform
+    label: Rechtsform
+    type: string
+  - name: strasse
+    label: Straße und Hausnummer
+    type: string
+  - name: plz
+    label: PLZ
+    type: string
+  - name: ort
+    label: Ort
+    type: string
+  - name: telefon_anzeige
+    label: Telefon (wie angezeigt)
+    type: string
+  - name: telefon_international
+    label: Telefon international (z. B. +4917642966317)
+    type: string
+  - name: whatsapp_nummer
+    label: WhatsApp-Nummer ohne + (z. B. 4917642966317)
+    type: string
+  - name: email
+    label: E-Mail
+    type: string
+  - name: wirtschafts_id
+    label: Wirtschafts-Identifikationsnummer
+    type: string
+  - name: google_profil
+    label: Link zum Google-Unternehmensprofil
+    type: string
+  - name: website_url
+    label: Adresse der Website (ohne / am Ende)
+    type: string
+  - name: suchmaschinen_erlauben
+    label: Bei Google anzeigen (erst nach Domain-Umzug einschalten)
+    type: boolean
+  - name: oeffnungszeiten
+    label: Erreichbarkeit
+    type: object
+    fields:
+    - name: tage
+      label: Tage
+      type: select
+      options:
+        values:
+        - mo-fr
+        - sa
+        - so
+    - name: von
+      label: von (z. B. 08:00)
+      type: string
+    - name: bis
+      label: bis (z. B. 18:00)
+      type: string
+    list: true
+  - name: einsatzgebiet
+    label: Orte im Einsatzgebiet (erster Ort = Mittelpunkt)
+    type: string
+    list: true
+  - name: preis_ab_stunde
+    label: Stundenpreis 'ab' in € (leer = kein Preis anzeigen)
+    type: number
+  - name: senioren_rabatt_prozent
+    label: Seniorenrabatt in %
+    type: number
+  - name: senioren_ab_alter
+    label: Seniorenrabatt ab Alter
+    type: number
+  - name: sprachen
+    label: Sprachen (Reihenfolge im Menü, erste = Startseite)
+    type: string
+    list: true
+  - name: titelbild
+    label: Titelbild (oben)
+    type: object
+    fields:
+    - name: bild
+      label: Bild
+      type: image
+    - name: symbolbild
+      label: '''Symbolbild'' auf das Bild schreiben'
+      type: boolean
+  - name: leistungen
+    label: Bilder der Leistungen
+    type: object
+    fields:
+    - name: id
+      label: Leistung (nicht ändern)
+      type: select
+      options:
+        values: &id001
+        - wohnung
+        - buero
+        - treppenhaus
+        - fenster
+        - grund
+        - spezial
+    - name: icon
+      label: Symbol
+      type: select
+      options:
+        values:
+        - haus
+        - buero
+        - treppe
+        - fenster
+        - schluessel
+        - sofa
+    - name: bild
+      label: Bild
+      type: image
+    - name: symbolbild
+      label: '''Symbolbild'' auf das Bild schreiben'
+      type: boolean
+    list: true
+  - name: bild_vorteile
+    label: Bild im Bereich 'Warum wir'
+    type: object
+    fields:
+    - name: bild
+      label: Bild
+      type: image
+    - name: symbolbild
+      label: '''Symbolbild'' auf das Bild schreiben'
+      type: boolean
+- name: texte_de
+  label: Texte – Deutsch
+  type: file
+  path: content/texte/de.yml
+  fields: &id002
+  - name: sprache_name
+    label: Name der Sprache (im Sprachmenü)
+    type: string
+  - name: sprache_kurz
+    label: Kürzel (z. B. DE)
+    type: string
+  - name: richtung
+    label: Schreibrichtung
+    type: select
+    options:
+      values:
+      - ltr
+      - rtl
+  - name: meta
+    label: Google-Suche (Titel & Beschreibung)
+    type: object
+    fields:
+    - name: titel
+      label: Seitentitel (max. ca. 60 Zeichen)
+      type: string
+    - name: beschreibung
+      label: Beschreibung (max. ca. 155 Zeichen)
+      type: text
+  - name: ui
+    label: Kleine Texte (Buttons, Menü)
+    type: object
+    fields:
+    - name: menue
+      label: Menü
+      type: string
+    - name: schliessen
+      label: Schließen
+      type: string
+    - name: sprache_waehlen
+      label: Sprache wählen
+      type: string
+    - name: anrufen
+      label: Anrufen
+      type: string
+    - name: whatsapp
+      label: WhatsApp
+      type: string
+    - name: email
+      label: E-Mail
+      type: string
+    - name: whatsapp_nachricht
+      label: Vorausgefüllte WhatsApp-Nachricht
+      type: text
+    - name: zum_inhalt
+      label: Zum Inhalt springen
+      type: string
+    - name: ort_zeile
+      label: Ort in der obersten Leiste
+      type: string
+    - name: whatsapp_leistung
+      label: WhatsApp-Nachricht pro Leistung ({leistung} = Name der Leistung)
+      type: string
+    - name: alle_orte
+      label: Alle Orte
+      type: string
+    - name: symbolbild_hinweis
+      label: Wort für 'Symbolbild' (Bildbeschreibung)
+      type: string
+    - name: tage
+      label: Wochentage
+      type: object
+      fields:
+      - name: mo-fr
+        label: Montag–Freitag
+        type: string
+      - name: sa
+        label: Samstag
+        type: string
+      - name: so
+        label: Sonntag
+        type: string
+    - name: geschlossen
+      label: geschlossen
+      type: string
+    - name: uhr
+      label: Uhr (leer lassen, wenn nicht üblich)
+      type: string
+    - name: rechtstexte_hinweis
+      label: 'Hinweis: Rechtstexte nur auf Deutsch (bei Deutsch leer)'
+      type: text
+  - name: nav
+    label: Menüpunkte
+    type: object
+    fields:
+    - name: leistungen
+      label: Leistungen
+      type: string
+    - name: senioren
+      label: Seniorenangebot
+      type: string
+    - name: ablauf
+      label: So geht's
+      type: string
+    - name: gebiet
+      label: Einsatzgebiet
+      type: string
+    - name: faq
+      label: Fragen
+      type: string
+    - name: kontakt
+      label: Kontakt
+      type: string
+  - name: hero
+    label: Startbereich (oben)
+    type: object
+    fields:
+    - name: oberzeile
+      label: Kleine Zeile über dem Titel
+      type: string
+    - name: titel
+      label: Großer Titel
+      type: string
+    - name: text
+      label: Text
+      type: text
+    - name: button_haupt
+      label: Button WhatsApp
+      type: string
+    - name: button_zweit
+      label: Button Anrufen
+      type: string
+    - name: badge
+      label: Text im Senioren-Kärtchen
+      type: string
+    - name: merkmale
+      label: Häkchen-Punkte
+      type: string
+      list: true
+  - name: leistungen_bereich
+    label: Leistungen – Überschrift
+    type: object
+    fields:
+    - name: oberzeile
+      label: Kleine Zeile
+      type: string
+    - name: titel
+      label: Titel
+      type: string
+    - name: text
+      label: Text
+      type: text
+    - name: anfragen
+      label: Link 'Anfragen'
+      type: string
+  - name: leistungen
+    label: Leistungen
+    type: object
+    fields:
+    - name: id
+      label: Leistung (nicht ändern)
+      type: select
+      options:
+        values: *id001
+    - name: titel
+      label: Name der Leistung
+      type: string
+    - name: text
+      label: Kurzer Text
+      type: text
+    - name: punkte
+      label: Punkte
+      type: string
+      list: true
+    list: true
+  - name: preis
+    label: Preis-Hinweis ({preis} = Stundenpreis aus Firmendaten)
+    type: object
+    fields:
+    - name: zeile
+      label: Preiszeile
+      type: string
+    - name: hinweis
+      label: Erklärung darunter
+      type: text
+  - name: senioren
+    label: Seniorenangebot
+    type: object
+    fields:
+    - name: oberzeile
+      label: Kleine Zeile
+      type: string
+    - name: titel
+      label: Titel
+      type: string
+    - name: text
+      label: Text
+      type: text
+    - name: hinweis
+      label: Hinweis im Kasten
+      type: text
+    - name: button
+      label: Button
+      type: string
+  - name: ablauf
+    label: So geht's (Ablauf)
+    type: object
+    fields:
+    - name: oberzeile
+      label: Kleine Zeile
+      type: string
+    - name: titel
+      label: Titel
+      type: string
+    - name: schritte
+      label: Schritte
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: text
+        label: Text
+        type: text
+      list: true
+  - name: vorteile
+    label: Warum wir (Vorteile)
+    type: object
+    fields:
+    - name: oberzeile
+      label: Kleine Zeile
+      type: string
+    - name: titel
+      label: Titel
+      type: string
+    - name: punkte
+      label: Vorteile
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: text
+        label: Text
+        type: text
+      list: true
+  - name: gebiet
+    label: Einsatzgebiet
+    type: object
+    fields:
+    - name: oberzeile
+      label: Kleine Zeile
+      type: string
+    - name: titel
+      label: Titel
+      type: string
+    - name: text
+      label: Text
+      type: text
+    - name: hinweis
+      label: Hinweis
+      type: text
+    - name: google_link
+      label: Text des Google-Links
+      type: string
+  - name: faq_bereich
+    label: Fragen – Überschrift
+    type: object
+    fields:
+    - name: oberzeile
+      label: Kleine Zeile
+      type: string
+    - name: titel
+      label: Titel
+      type: string
+  - name: faq
+    label: Häufige Fragen
+    type: object
+    fields:
+    - name: frage
+      label: Frage
+      type: string
+    - name: antwort
+      label: Antwort
+      type: text
+    list: true
+  - name: kontakt
+    label: Kontakt
+    type: object
+    fields:
+    - name: oberzeile
+      label: Kleine Zeile
+      type: string
+    - name: titel
+      label: Titel
+      type: string
+    - name: text
+      label: Text
+      type: text
+    - name: inhaber
+      label: Wort 'Inhaber'
+      type: string
+    - name: zeiten_titel
+      label: Überschrift Erreichbarkeit
+      type: string
+    - name: adresse_titel
+      label: Überschrift Adresse
+      type: string
+  - name: footer
+    label: Fußzeile
+    type: object
+    fields:
+    - name: slogan
+      label: Slogan
+      type: string
+    - name: impressum
+      label: Impressum
+      type: string
+    - name: datenschutz
+      label: Datenschutz
+      type: string
+    - name: rechte
+      label: Alle Rechte vorbehalten
+      type: string
+    - name: bilder_hinweis
+      label: Hinweis Symbolbilder
+      type: string
+- name: texte_ar
+  label: Texte – Arabisch (العربية)
+  type: file
+  path: content/texte/ar.yml
+  fields: *id002
+- name: texte_en
+  label: Texte – Englisch
+  type: file
+  path: content/texte/en.yml
+  fields: *id002
+- name: texte_tr
+  label: Texte – Türkisch
+  type: file
+  path: content/texte/tr.yml
+  fields: *id002
+- name: texte_ku
+  label: Texte – Kurdisch (Kurmancî)
+  type: file
+  path: content/texte/ku.yml
+  fields: *id002
+- name: texte_fr
+  label: Texte – Französisch
+  type: file
+  path: content/texte/fr.yml
+  fields: *id002

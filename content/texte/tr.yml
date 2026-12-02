@@ -1,0 +1,172 @@
+sprache_name: Türkçe
+sprache_kurz: TR
+richtung: ltr
+
+meta:
+  titel: Bassem Reinigung – Norderstedt ve Kuzey Hamburg'da temizlik hizmetleri
+  beschreibung: Norderstedt, Kuzey Hamburg ve çevresinde ev, ofis, merdiven boşluğu ve cam temizliği. WhatsApp veya telefonla size özel teklif. 65 yaş üstüne %10 indirim.
+
+ui:
+  menue: Menü
+  schliessen: Kapat
+  sprache_waehlen: Dil seçin
+  anrufen: Arayın
+  whatsapp: WhatsApp
+  email: E-posta
+  whatsapp_nachricht: Merhaba Bassem Reinigung, temizlik hizmetiniz hakkında bilgi almak istiyorum.
+  zum_inhalt: İçeriğe geç
+  ort_zeile: Norderstedt ve çevresi
+  whatsapp_leistung: "Merhaba Bassem Reinigung, şu hizmetle ilgileniyorum: {leistung}."
+  alle_orte: Tüm bölgeler
+  symbolbild_hinweis: Temsili görsel
+  tage:
+    mo-fr: Pzt–Cum
+    sa: Cmt
+    so: Paz
+  geschlossen: kapalı
+  uhr: ""
+  rechtstexte_hinweis: Künye (Impressum) ve gizlilik politikası Almanca olarak mevcuttur.
+
+nav:
+  leistungen: Hizmetler
+  senioren: Yaşlılara özel
+  ablauf: Nasıl çalışır
+  gebiet: Hizmet bölgesi
+  faq: SSS
+  kontakt: İletişim
+
+hero:
+  oberzeile: Norderstedt ve çevresinde temizlik hizmetleri
+  titel: Huzur veren temizlik.
+  text: Eviniz ve iş yeriniz için – tek seferlik veya düzenli, özenli ve güvenilir. Bize yazın, size özel bir teklif hazırlayalım.
+  button_haupt: WhatsApp ile teklif alın
+  button_zweit: Hemen arayın
+  badge: 65 yaş üstüne indirim
+  merkmale:
+    - Tek seferlik veya düzenli
+    - Saatlik {preis} €'dan başlayan fiyatlar
+    - Sabit muhatap
+    - 65 yaş üstüne %10 indirim
+
+leistungen_bereich:
+  oberzeile: Hizmetlerimiz
+  titel: Pencereden merdivene her yer tertemiz
+  text: Daire, ev, ofis ve ortak alanları temizliyoruz. İhtiyacınızı söyleyin – kapsamı size göre belirleyelim.
+  anfragen: Bilgi alın
+
+leistungen:
+  - id: wohnung
+    titel: Ev ve daire temizliği
+    text: Hiç uğraşmadan bakımlı bir ev – tek seferlik veya düzenli aralıklarla.
+    punkte:
+      - Mutfak, banyo ve yaşam alanları
+      - Zeminler, yüzeyler ve toz alma
+      - haftalık, iki haftada bir veya ihtiyaca göre
+  - id: buero
+    titel: Düzenli bakım ve ofis temizliği
+    text: Çalışanların ve müşterilerin severek girdiği temiz iş yerleri.
+    punkte:
+      - Ofisler, muayenehaneler ve iş yerleri
+      - Tuvalet ve mutfak alanları
+      - Çalışma saatleriniz dışında temizlik mümkün
+  - id: treppenhaus
+    titel: Merdiven boşluğu temizliği
+    text: Binanızın ilk izlenimi – kiracılar, ev sahipleri ve ziyaretçiler için bakımlı.
+    punkte:
+      - Merdivenler, sahanlıklar ve korkuluklar
+      - Giriş alanı ve posta kutuları
+      - Site yönetimleri için sabit aralıklar
+  - id: fenster
+    titel: Cam ve pencere temizliği
+    text: Net görüş, daha fazla ışık – ev, ofis ve vitrinler için iz bırakmadan.
+    punkte:
+      - Pencereler, çerçeveler ve denizlikler
+      - Cam kapılar ve cam yüzeyler
+      - İş yerleri için vitrinler
+  - id: grund
+    titel: Detaylı temizlik, taşınma ve teslim temizliği
+    text: Köşelerine kadar titiz – taşınmadan önce veya daire tesliminde ideal.
+    punkte:
+      - Taşınırken giriş ve çıkış temizliği
+      - Daire teslimi için son temizlik
+      - Anlaşmaya göre yoğun detaylı temizlik
+  - id: spezial
+    titel: Halı, döşeme ve inşaat sonrası temizlik
+    text: Özel durumlar için – tadilat veya yoğun kullanım sonrası odalar yeniden ferah olsun.
+    punkte:
+      - Halılar ve halıfleks
+      - Döşemeli mobilyalar
+      - Tadilat sonrası temizlik
+
+preis:
+  zeile: "Saatlik {preis} €'dan başlayan fiyatlar"
+  hinweis: "Kesin fiyat, temizliğin türüne ve kapsamına göre belirlenir. Önceden size özel ve bağlayıcı olmayan bir teklif alırsınız."
+
+senioren:
+  oberzeile: Gönülden bir teklif
+  titel: 65 yaş ve üzeri müşterilere %10 indirim
+  text: Norderstedt ve çevresindeki yaşlıların da evlerinde kendilerini tamamen rahat hissetmesini istiyoruz. Bu yüzden 65 yaş ve üzeri müşterilerimiz temizlikte %10 indirim alır.
+  hinweis: Bize ulaştığınızda teklifi belirtmeniz yeterli – telefonla da olur. Aileniz de sizin adınıza bizimle iletişime geçebilir.
+  button: Hemen arayın
+
+ablauf:
+  oberzeile: Çok kolay
+  titel: Üç adımda temiz bir ev
+  schritte:
+    - titel: Bize ulaşın
+      text: WhatsApp'tan yazın veya arayın. Neyin temizleneceğini kısaca anlatın – fotoğraf da gönderebilirsiniz.
+    - titel: Teklifinizi alın
+      text: Size özel bir teklif hazırlarız. Gerekirse önce yerinde bakarız.
+    - titel: Temizliğin tadını çıkarın
+      text: Anlaştığımız tarihte temizlik yaparız – tek seferlik veya düzenli.
+
+vorteile:
+  oberzeile: Neden Bassem Reinigung
+  titel: Özenli, güvenilir ve kişisel
+  punkte:
+    - titel: Kişisel muhatap
+      text: Her zaman aynı kişiyle görüşürsünüz – çağrı merkezi yok, dolambaç yok.
+    - titel: Net anlaşma
+      text: Başlamadan önce neyin temizleneceğini ve ne kadar tutacağını tam olarak bilirsiniz.
+    - titel: Esnek randevular
+      text: Pazartesiden cumartesiye, tek seferlik veya düzenli – gününüze uygun şekilde.
+    - titel: En ince ayrıntısına kadar
+      text: Sistemli ve özenli çalışırız; sonuca güvenebilirsiniz.
+
+gebiet:
+  oberzeile: Hizmet bölgesi
+  titel: Norderstedt ve çevresinde hizmetinizdeyiz
+  text: Norderstedt'te, Hamburg'un kuzeyinde ve Norderstedt çevresindeki yerleşim yerlerinde temizlik yapıyoruz.
+  hinweis: Bölgeniz listede yok mu? Sormanız yeterli – çoğu zaman bir çözüm buluruz.
+  google_link: Google Haritalar'da Bassem Reinigung
+
+faq_bereich:
+  oberzeile: Sık sorulan sorular
+  titel: Bilmekte fayda var
+
+faq:
+  - frage: Temizlik ne kadar tutar?
+    antwort: Temizlik fiyatlarımız saatlik {preis} €'dan başlar. Kesin fiyat büyüklüğe, duruma ve sıklığa göre değişir – bu yüzden önceden size özel ve bağlayıcı olmayan bir teklif hazırlarız. 65 yaş ve üzeri müşterilerimize ayrıca %10 indirim uygulanır. Neyin temizleneceğini kısaca yazın, mümkünse birkaç fotoğrafla.
+  - frage: Tek seferlik mi, düzenli mi temizlik yapıyorsunuz?
+    antwort: İkisini de. Örneğin taşınırken tek seferlik işler ve haftalık, iki haftada bir veya aylık düzenli temizlik yapıyoruz.
+  - frage: Yaşlı indirimini nasıl alırım?
+    antwort: 65 yaşında veya daha büyükseniz, bize ulaştığınızda bunu belirtin. Temizlikte %10 indirim alırsınız.
+  - frage: Temizlik sırasında evde olmam gerekir mi?
+    antwort: Şart değil. Bunu sizinle birlikte kararlaştırırız – örneğin düzenli temizlikte anlaşmalı anahtar teslimiyle.
+  - frage: Site yönetimleri ve firmalar için de çalışıyor musunuz?
+    antwort: Evet. Merdiven boşluklarını, ofisleri, muayenehaneleri ve iş yerlerini temizliyoruz – isterseniz sabit aralıklarla.
+
+kontakt:
+  oberzeile: İletişim
+  titel: Hemen bağlayıcı olmayan teklif isteyin
+  text: Bize en hızlı WhatsApp veya telefonla ulaşabilirsiniz. En kısa sürede size dönüş yaparız.
+  inhaber: İşletme sahibi
+  zeiten_titel: Ulaşılabilirlik
+  adresse_titel: Adres
+
+footer:
+  slogan: Titiz. Güvenilir. Temiz.
+  impressum: Künye
+  datenschutz: Gizlilik politikası
+  rechte: Tüm hakları saklıdır.
+  bilder_hinweis: Bu web sitesindeki fotoğraflar temsili görsellerdir.

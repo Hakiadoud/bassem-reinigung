@@ -1,0 +1,88 @@
+# Firmendaten – gelten für alle Sprachen.
+# Änderungen am besten über Pages CMS (https://app.pagescms.org) vornehmen.
+
+firmenname: Bassem Reinigung
+inhaber: Saeid Omar
+rechtsform: Einzelunternehmen
+strasse: Bürgermeister-Klute-Str. 26
+plz: "22844"
+ort: Norderstedt
+telefon_anzeige: 0176 42966317
+telefon_international: "+4917642966317"
+whatsapp_nummer: "4917642966317"
+email: bassem.reinigung@gmail.com
+wirtschafts_id: DE466130667-00001
+google_profil: https://maps.google.com/?cid=3146827281369196117
+
+# Adresse der fertigen Website (ohne / am Ende). Nach dem Domainkauf hier ändern.
+website_url: https://hakiadoud.github.io/bassem-reinigung
+# Erst auf "true" stellen, wenn die Website mit eigener Domain live ist.
+suchmaschinen_erlauben: false
+
+oeffnungszeiten:
+  - tage: mo-fr
+    von: "08:00"
+    bis: "18:00"
+  - tage: sa
+    von: "09:00"
+    bis: "14:00"
+
+einsatzgebiet:
+  - Norderstedt
+  - Hamburg-Nord
+  - Henstedt-Ulzburg
+  - Quickborn
+  - Tangstedt
+  - Ellerau
+  - Kaltenkirchen
+  - Bad Segeberg
+
+# Stundenpreis "ab" in Euro (Endpreis). Leer lassen = kein Preis auf der Website.
+preis_ab_stunde: 35
+
+senioren_rabatt_prozent: 10
+senioren_ab_alter: 65
+
+# Reihenfolge der Sprachen im Sprachmenü. Die erste ist die Hauptsprache (Startseite).
+sprachen:
+  - de
+  - ar
+  - en
+  - tr
+  - ku
+  - fr
+
+titelbild:
+  bild: /assets/img/fotos/titelbild.jpg
+  symbolbild: true
+
+# Bilder der Leistungen (Texte stehen in den Sprachdateien unter "leistungen").
+leistungen:
+  - id: wohnung
+    icon: haus
+    bild: /assets/img/fotos/wohnungsreinigung.jpg
+    symbolbild: true
+  - id: buero
+    icon: buero
+    bild: /assets/img/fotos/bueroreinigung.jpg
+    symbolbild: true
+  - id: treppenhaus
+    icon: treppe
+    bild: /assets/img/fotos/treppenhausreinigung.jpg
+    symbolbild: true
+  - id: fenster
+    icon: fenster
+    bild: /assets/img/fotos/fensterreinigung.jpg
+    symbolbild: true
+  - id: grund
+    icon: schluessel
+    bild: /assets/img/fotos/endreinigung.jpg
+    symbolbild: true
+  - id: spezial
+    icon: sofa
+    bild: /assets/img/fotos/grundreinigung.jpg
+    symbolbild: true
+
+bild_vorteile:
+  bild: /assets/img/fotos/ausstattung.jpg
+  symbolbild: true

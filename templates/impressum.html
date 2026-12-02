@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}Impressum – {{ firma.firmenname }}{% endblock %}
+{% block description %}Impressum von {{ firma.firmenname }}, {{ firma.ort }}.{% endblock %}
+{% block main %}
+<section class="legal">
+  <div class="wrap wrap--narrow">
+    <h1>Impressum</h1>
+
+    <h2>Angaben gemäß § 5 DDG</h2>
+    <p>{{ firma.firmenname }}<br>
+    Inhaber: {{ firma.inhaber }}<br>
+    Rechtsform: {{ firma.rechtsform }}<br>
+    {{ firma.strasse }}<br>
+    {{ firma.plz }} {{ firma.ort }}<br>
+    Deutschland</p>
+
+    <h2>Kontakt</h2>
+    <p>Telefon: <a href="tel:{{ firma.telefon_international }}">{{ firma.telefon_anzeige }}</a><br>
+    E-Mail: <a href="mailto:{{ firma.email }}">{{ firma.email }}</a></p>
+
+    <h2>Wirtschafts-Identifikationsnummer</h2>
+    <p>Wirtschafts-Identifikationsnummer gemäß § 139c Abgabenordnung:<br>{{ firma.wirtschafts_id }}</p>
+
+    <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+    <p>{{ firma.inhaber }}<br>{{ firma.strasse }}<br>{{ firma.plz }} {{ firma.ort }}</p>
+
+    <h2>Verbraucherstreitbeilegung</h2>
+    <p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+
+    <h2>Bildnachweis</h2>
+    <p>Die Fotos auf dieser Website sind Symbolbilder. Sie wurden mithilfe künstlicher Intelligenz erstellt und zeigen keine tatsächlichen Einsätze von {{ firma.firmenname }}. Logo und Gestaltung: {{ firma.firmenname }}.</p>
+
+    <h2>Haftung für Links</h2>
+    <p>Unsere Website enthält Links zu externen Websites Dritter (z. B. Google Maps, WhatsApp). Auf deren Inhalte haben wir keinen Einfluss; für sie ist der jeweilige Anbieter oder Betreiber verantwortlich. Bei Bekanntwerden von Rechtsverletzungen entfernen wir derartige Links umgehend.</p>
+
+    <p class="legal__back"><a class="textlink" href="{{ root }}">← Zur Startseite</a></p>
+  </div>
+</section>
+{% endblock %}

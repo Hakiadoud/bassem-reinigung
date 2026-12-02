@@ -1,0 +1,172 @@
+sprache_name: Deutsch
+sprache_kurz: DE
+richtung: ltr
+
+meta:
+  titel: Bassem Reinigung – Gebäudereinigung in Norderstedt & Hamburg-Nord
+  beschreibung: Wohnungs-, Büro-, Treppenhaus- und Fensterreinigung in Norderstedt, Hamburg-Nord und Umgebung. Individuelles Angebot per WhatsApp oder Telefon. 10 % Seniorenrabatt ab 65.
+
+ui:
+  menue: Menü
+  schliessen: Schließen
+  sprache_waehlen: Sprache wählen
+  anrufen: Anrufen
+  whatsapp: WhatsApp
+  email: E-Mail
+  whatsapp_nachricht: Hallo Bassem Reinigung, ich interessiere mich für eine Reinigung.
+  zum_inhalt: Zum Inhalt springen
+  ort_zeile: Norderstedt & Umgebung
+  whatsapp_leistung: "Hallo Bassem Reinigung, ich interessiere mich für: {leistung}."
+  alle_orte: Alle Orte
+  symbolbild_hinweis: Symbolbild
+  tage:
+    mo-fr: Mo–Fr
+    sa: Sa
+    so: So
+  geschlossen: geschlossen
+  uhr: Uhr
+  rechtstexte_hinweis: ""
+
+nav:
+  leistungen: Leistungen
+  senioren: Seniorenangebot
+  ablauf: So geht's
+  gebiet: Einsatzgebiet
+  faq: Fragen
+  kontakt: Kontakt
+
+hero:
+  oberzeile: Gebäudereinigung in Norderstedt & Umgebung
+  titel: Sauberkeit zum Wohlfühlen.
+  text: Für Ihr Zuhause und Ihre Geschäftsräume – einmalig oder regelmäßig, sorgfältig und zuverlässig. Schreiben Sie uns, und Sie erhalten ein individuelles Angebot.
+  button_haupt: Angebot per WhatsApp
+  button_zweit: Jetzt anrufen
+  badge: Seniorenrabatt ab 65
+  merkmale:
+    - Einmalig oder regelmäßig
+    - Ab {preis} € pro Stunde
+    - Fester Ansprechpartner
+    - 10 % Rabatt ab 65
+
+leistungen_bereich:
+  oberzeile: Unsere Leistungen
+  titel: Alles sauber – vom Fenster bis zum Treppenhaus
+  text: Wir reinigen Wohnungen, Häuser, Büros und Gemeinschaftsflächen. Sagen Sie uns, was Sie brauchen – wir passen den Umfang an Ihren Bedarf an.
+  anfragen: Anfragen
+
+leistungen:
+  - id: wohnung
+    titel: Wohnungs- und Haushaltsreinigung
+    text: Ein gepflegtes Zuhause ohne Aufwand für Sie – ob einmalig oder im festen Rhythmus.
+    punkte:
+      - Küche, Bad und Wohnräume
+      - Böden, Oberflächen und Staubwischen
+      - wöchentlich, 14-tägig oder nach Bedarf
+  - id: buero
+    titel: Unterhalts- und Büroreinigung
+    text: Saubere Arbeitsplätze, die Mitarbeitende und Kunden gern betreten.
+    punkte:
+      - Büros, Praxen und Geschäftsräume
+      - Sanitär- und Küchenbereiche
+      - Reinigung außerhalb Ihrer Arbeitszeiten möglich
+  - id: treppenhaus
+    titel: Treppenhausreinigung
+    text: Der erste Eindruck Ihres Hauses – gepflegt für Mieter, Eigentümer und Besucher.
+    punkte:
+      - Treppen, Podeste und Geländer
+      - Eingangsbereich und Briefkastenanlage
+      - feste Intervalle für Hausverwaltungen
+  - id: fenster
+    titel: Fenster- und Glasreinigung
+    text: Klare Sicht und mehr Licht – streifenfrei für Wohnung, Büro und Schaufenster.
+    punkte:
+      - Fenster, Rahmen und Fensterbänke
+      - Glastüren und Glasflächen
+      - Schaufenster für Geschäfte
+  - id: grund
+    titel: Grund-, End- und Umzugsreinigung
+    text: Gründlich bis in die Ecken – ideal vor dem Einzug oder für die Wohnungsübergabe.
+    punkte:
+      - Reinigung bei Ein- und Auszug
+      - Endreinigung für die Wohnungsübergabe
+      - intensive Grundreinigung nach Absprache
+  - id: spezial
+    titel: Teppich-, Polster- und Bauendreinigung
+    text: Für besondere Fälle – damit Räume nach Renovierung oder intensiver Nutzung wieder frisch sind.
+    punkte:
+      - Teppiche und Teppichböden
+      - Polstermöbel
+      - Bauendreinigung nach Renovierung
+
+preis:
+  zeile: "Ab {preis} € pro Stunde"
+  hinweis: "Der genaue Preis richtet sich nach Art und Umfang der Reinigung. Sie erhalten vorab ein individuelles, unverbindliches Angebot."
+
+senioren:
+  oberzeile: Unser Herzensangebot
+  titel: 10 % Rabatt für Seniorinnen und Senioren ab 65
+  text: Wir möchten, dass sich auch ältere Menschen in Norderstedt und Umgebung zu Hause rundum wohlfühlen. Deshalb erhalten Kundinnen und Kunden ab 65 Jahren 10 % Rabatt auf ihre Reinigung.
+  hinweis: Erwähnen Sie das Angebot einfach bei Ihrer Anfrage – gern auch telefonisch. Angehörige dürfen sich ebenfalls gern für Sie melden.
+  button: Jetzt anrufen
+
+ablauf:
+  oberzeile: So einfach geht's
+  titel: In drei Schritten zur sauberen Wohnung
+  schritte:
+    - titel: Kontakt aufnehmen
+      text: Schreiben Sie uns per WhatsApp oder rufen Sie an. Sagen Sie kurz, was gereinigt werden soll – gern mit Fotos.
+    - titel: Angebot erhalten
+      text: Sie bekommen ein individuelles Angebot. Bei Bedarf schauen wir uns die Räume vorher vor Ort an.
+    - titel: Sauberkeit genießen
+      text: Wir reinigen zum vereinbarten Termin – einmalig oder regelmäßig.
+
+vorteile:
+  oberzeile: Warum Bassem Reinigung
+  titel: Sorgfältig, zuverlässig und persönlich
+  punkte:
+    - titel: Persönlicher Ansprechpartner
+      text: Sie haben einen festen Ansprechpartner – ohne Callcenter und ohne Umwege.
+    - titel: Klare Absprachen
+      text: Vor dem Start wissen Sie genau, was gereinigt wird und was es kostet.
+    - titel: Flexible Termine
+      text: Montag bis Samstag, einmalig oder im festen Rhythmus – passend zu Ihrem Alltag.
+    - titel: Gründlich bis ins Detail
+      text: Wir arbeiten mit System und Sorgfalt, damit Sie sich auf das Ergebnis verlassen können.
+
+gebiet:
+  oberzeile: Einsatzgebiet
+  titel: In Norderstedt und Umgebung für Sie da
+  text: Wir reinigen in Norderstedt, im Hamburger Norden und in den Orten rund um Norderstedt.
+  hinweis: Ihr Ort ist nicht dabei? Fragen Sie einfach – oft finden wir eine Lösung.
+  google_link: Bassem Reinigung auf Google Maps
+
+faq_bereich:
+  oberzeile: Häufige Fragen
+  titel: Gut zu wissen
+
+faq:
+  - frage: Was kostet eine Reinigung?
+    antwort: Unsere Reinigung kostet ab {preis} € pro Stunde. Der genaue Preis hängt von Größe, Zustand und Häufigkeit ab – deshalb erhalten Sie vorab ein individuelles und unverbindliches Angebot. Ab 65 Jahren erhalten Sie zusätzlich 10 % Rabatt. Schreiben Sie uns kurz, was gereinigt werden soll, gern mit ein paar Fotos.
+  - frage: Reinigen Sie einmalig oder regelmäßig?
+    antwort: Beides. Wir übernehmen einmalige Einsätze, zum Beispiel bei einem Umzug, und regelmäßige Reinigungen – wöchentlich, alle zwei Wochen oder monatlich.
+  - frage: Wie bekomme ich den Seniorenrabatt?
+    antwort: Wenn Sie 65 Jahre oder älter sind, erwähnen Sie das bitte bei Ihrer Anfrage. Sie erhalten dann 10 % Rabatt auf die Reinigung.
+  - frage: Muss ich während der Reinigung zu Hause sein?
+    antwort: Nicht unbedingt. Das stimmen wir gemeinsam mit Ihnen ab – zum Beispiel mit einer vereinbarten Schlüsselübergabe bei regelmäßiger Reinigung.
+  - frage: Arbeiten Sie auch für Hausverwaltungen und Firmen?
+    antwort: Ja. Wir reinigen Treppenhäuser, Büros, Praxen und Geschäftsräume – auf Wunsch in festen Intervallen.
+
+kontakt:
+  oberzeile: Kontakt
+  titel: Jetzt unverbindlich anfragen
+  text: Am schnellsten erreichen Sie uns per WhatsApp oder Telefon. Wir melden uns so bald wie möglich bei Ihnen.
+  inhaber: Inhaber
+  zeiten_titel: Erreichbarkeit
+  adresse_titel: Adresse
+
+footer:
+  slogan: Gründlich. Zuverlässig. Sauber.
+  impressum: Impressum
+  datenschutz: Datenschutz
+  rechte: Alle Rechte vorbehalten.
+  bilder_hinweis: Die Fotos auf dieser Website sind Symbolbilder.
