@@ -78,9 +78,13 @@ leistungen:
     icon: schluessel
     bild: /assets/img/fotos/endreinigung.jpg
     symbolbild: true
-  - id: spezial
+  - id: polster
     icon: sofa
-    bild: /assets/img/fotos/grundreinigung.jpg
+    bild: /assets/img/fotos/teppich-polsterreinigung.jpg
+    symbolbild: true
+  - id: bau
+    icon: rolle
+    bild: /assets/img/fotos/bauendreinigung.jpg
     symbolbild: true
 
 bild_vorteile:

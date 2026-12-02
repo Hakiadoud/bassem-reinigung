@@ -90,13 +90,20 @@ leistungen:
       - Reinigung bei Ein- und Auszug
       - Endreinigung für die Wohnungsübergabe
       - intensive Grundreinigung nach Absprache
-  - id: spezial
-    titel: Teppich-, Polster- und Bauendreinigung
-    text: Für besondere Fälle – damit Räume nach Renovierung oder intensiver Nutzung wieder frisch sind.
+  - id: polster
+    titel: Teppich- und Polsterreinigung
+    text: Frische für Textilien – Flecken und Gerüche raus, damit Sofa, Teppich und Matratze wieder sauber und gepflegt sind.
     punkte:
       - Teppiche und Teppichböden
-      - Polstermöbel
-      - Bauendreinigung nach Renovierung
+      - Sofas, Sessel und Polsterstühle
+      - Matratzen
+  - id: bau
+    titel: Bauendreinigung
+    text: Nach Renovierung, Umbau oder Neubau – wir entfernen Staub und Baurückstände, damit Sie sofort einziehen oder öffnen können.
+    punkte:
+      - Baustaub und Baurückstände entfernen
+      - Fenster, Rahmen und Böden reinigen
+      - bezugsfertig für Einzug oder Übergabe
 
 preis:
   zeile: "Ab {preis} € pro Stunde"

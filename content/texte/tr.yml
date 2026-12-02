@@ -90,13 +90,20 @@ leistungen:
       - Taşınırken giriş ve çıkış temizliği
       - Daire teslimi için son temizlik
       - Anlaşmaya göre yoğun detaylı temizlik
-  - id: spezial
-    titel: Halı, döşeme ve inşaat sonrası temizlik
-    text: Özel durumlar için – tadilat veya yoğun kullanım sonrası odalar yeniden ferah olsun.
+  - id: polster
+    titel: Halı ve koltuk yıkama
+    text: Kumaşlara tazelik – lekeler ve kokular gider; koltuk, halı ve yatak yeniden temiz ve bakımlı olur.
     punkte:
       - Halılar ve halıfleks
-      - Döşemeli mobilyalar
-      - Tadilat sonrası temizlik
+      - Koltuklar, berjerler ve döşemeli sandalyeler
+      - Yataklar
+  - id: bau
+    titel: İnşaat sonrası temizlik
+    text: Tadilat, dönüşüm veya yeni yapı sonrası – toz ve inşaat artıklarını temizleriz; hemen taşınabilir veya açılış yapabilirsiniz.
+    punkte:
+      - İnşaat tozu ve artıklarının temizlenmesi
+      - Pencere, çerçeve ve zemin temizliği
+      - Taşınmaya veya teslime hazır
 
 preis:
   zeile: "Saatlik {preis} €'dan başlayan fiyatlar"

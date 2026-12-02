@@ -12,8 +12,8 @@ S = lambda name, label, **kw: {"name": name, "label": label, "type": "string", *
 T = lambda name, label, **kw: {"name": name, "label": label, "type": "text", **kw}
 OBJ = lambda name, label, fields, **kw: {"name": name, "label": label, "type": "object", "fields": fields, **kw}
 
-LEISTUNG_IDS = ["wohnung", "buero", "treppenhaus", "fenster", "grund", "spezial"]
-ICONS = ["haus", "buero", "treppe", "fenster", "schluessel", "sofa"]
+LEISTUNG_IDS = ["wohnung", "buero", "treppenhaus", "fenster", "grund", "polster", "bau"]
+ICONS = ["haus", "buero", "treppe", "fenster", "schluessel", "sofa", "rolle"]
 
 texte_fields = [
     S("sprache_name", "Name der Sprache (im Sprachmenü)"),

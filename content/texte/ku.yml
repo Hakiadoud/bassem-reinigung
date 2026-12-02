@@ -90,13 +90,20 @@ leistungen:
       - Paqijkirin dema ketin û derketina ji malê
       - Paqijkirina dawîn ji bo radestkirina xanî
       - Paqijkirina bingehîn a xurt li gorî peymanê
-  - id: spezial
-    titel: Paqijkirina xalî, mobîlyayên nerm û piştî avakirinê
-    text: Ji bo rewşên taybet – da ku ode piştî nûkirinê an karanîna giran dîsa teze bin.
+  - id: polster
+    titel: Paqijkirina xalî û mobîlyayên nerm
+    text: Tezebûn ji bo qumaşan – em lekeyan û bêhnan radikin, da ku qenepe, xalî û doşek dîsa paqij û rêkûpêk bin.
     punkte:
       - Xalî û xalîçeyên erdê
-      - Mobîlyayên nerm
-      - Paqijkirin piştî nûkirinê
+      - Qenepe, kursiyên nerm û pal
+      - Doşek
+  - id: bau
+    titel: Paqijkirina piştî avakirinê
+    text: Piştî nûkirin, guhertin an avahiya nû – em toz û bermayiyên avakirinê radikin, da ku hûn yekser bikevin hundir an vekin.
+    punkte:
+      - Rakirina toz û bermayiyên avakirinê
+      - Paqijkirina pencere, çarçove û erdê
+      - Amade ji bo ketinê an radestkirinê
 
 preis:
   zeile: "Ji saetê {preis} € û pê ve"

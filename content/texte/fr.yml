@@ -90,13 +90,20 @@ leistungen:
       - Nettoyage à l'emménagement et au déménagement
       - Nettoyage final pour la remise du logement
       - grand nettoyage intensif sur demande
-  - id: spezial
-    titel: Nettoyage de tapis, de meubles rembourrés et de fin de chantier
-    text: Pour les cas particuliers – pour que les pièces retrouvent leur fraîcheur après des travaux ou une utilisation intensive.
+  - id: polster
+    titel: Nettoyage de tapis et de canapés
+    text: De la fraîcheur pour vos textiles – taches et odeurs éliminées, pour que canapé, tapis et matelas soient de nouveau propres et soignés.
     punkte:
       - Tapis et moquettes
-      - Meubles rembourrés
-      - Nettoyage de fin de chantier après rénovation
+      - Canapés, fauteuils et chaises rembourrées
+      - Matelas
+  - id: bau
+    titel: Nettoyage de fin de chantier
+    text: Après une rénovation, une transformation ou une construction neuve – nous éliminons poussière et résidus pour que vous puissiez emménager ou ouvrir immédiatement.
+    punkte:
+      - Élimination de la poussière et des résidus de chantier
+      - Nettoyage des fenêtres, cadres et sols
+      - prêt pour l'emménagement ou la remise des clés
 
 preis:
   zeile: "À partir de {preis} € de l'heure"

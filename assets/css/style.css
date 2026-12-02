@@ -138,7 +138,8 @@ html[lang="ar"] .eyebrow{letter-spacing:0;font-size:.95rem}
 .price__note{font-size:.95rem;color:var(--muted);max-width:36em}
 
 /* Karten Leistungen */
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:1.6rem}
+.cards>.card{flex:0 1 calc((100% - 3.2rem)/3)}
 .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
 .card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
 .card__media{position:relative}
@@ -259,7 +260,7 @@ html[lang="ar"] .eyebrow{letter-spacing:0;font-size:.95rem}
 
 /* ---------- Responsive ---------- */
 @media (max-width:1100px){
-  .cards{grid-template-columns:repeat(2,1fr)}
+  .cards>.card{flex-basis:calc((100% - 1.6rem)/2)}
 }
 @media (max-width:1220px){
   .burger{display:inline-flex}
@@ -282,7 +283,8 @@ html[lang="ar"] .eyebrow{letter-spacing:0;font-size:.95rem}
   .topbar__item:first-child{margin-inline-end:0}
   .logo img{height:38px}
   .header__in{min-height:68px}
-  .cards,.steps{grid-template-columns:1fr}
+  .cards>.card{flex-basis:100%}
+  .steps{grid-template-columns:1fr}
   .steps::before{display:none}
   .ticks{grid-template-columns:1fr}
   .hero__cta .btn{flex:1 1 100%}

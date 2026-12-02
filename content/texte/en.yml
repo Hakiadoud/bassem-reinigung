@@ -90,13 +90,20 @@ leistungen:
       - Cleaning when moving in or out
       - Final cleaning for the apartment handover
       - intensive deep cleaning by arrangement
-  - id: spezial
-    titel: Carpet, upholstery and post-construction cleaning
-    text: For special cases – so rooms look fresh again after renovation or heavy use.
+  - id: polster
+    titel: Carpet and upholstery cleaning
+    text: Freshness for your textiles – stains and odours out, so sofa, carpet and mattress are clean and well kept again.
     punkte:
       - Carpets and fitted carpets
-      - Upholstered furniture
-      - Final cleaning after renovation
+      - Sofas, armchairs and upholstered chairs
+      - Mattresses
+  - id: bau
+    titel: Post-construction cleaning
+    text: After renovation, conversion or new builds – we remove dust and building residue so you can move in or open straight away.
+    punkte:
+      - Removal of construction dust and residue
+      - Cleaning of windows, frames and floors
+      - ready for moving in or handover
 
 preis:
   zeile: "From €{preis} per hour"
