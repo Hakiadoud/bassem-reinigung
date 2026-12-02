@@ -75,7 +75,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .logo img{height:46px;width:auto}
 .nav{margin-inline-start:auto}
 .nav ul{display:flex;gap:.2rem}
-.nav a{display:block;padding:.5rem .75rem;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem}
+.nav a{display:block;white-space:nowrap;padding:.5rem .75rem;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem}
 .nav a:hover{background:var(--mint);color:var(--green)}
 .header__tools{display:flex;align-items:center;gap:.6rem}
 .lang{position:relative}
@@ -259,10 +259,9 @@ html[lang="ar"] .eyebrow{letter-spacing:0;font-size:.95rem}
 
 /* ---------- Responsive ---------- */
 @media (max-width:1100px){
-  .nav a{padding:.5rem .55rem;font-size:.9rem}
   .cards{grid-template-columns:repeat(2,1fr)}
 }
-@media (max-width:980px){
+@media (max-width:1220px){
   .burger{display:inline-flex}
   .nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:1rem 1.25rem 1.5rem;transform:translateY(-12px);opacity:0;visibility:hidden;transition:.25s;margin:0}
   .nav.is-open{transform:none;opacity:1;visibility:visible}
@@ -270,6 +269,8 @@ html[lang="ar"] .eyebrow{letter-spacing:0;font-size:.95rem}
   .nav a{font-size:1.05rem;padding:.8rem 1rem}
   .header__in{gap:.75rem}
   .header__tools{margin-inline-start:auto}
+}
+@media (max-width:980px){
   .hero__in,.split,.area,.contact__in{grid-template-columns:1fr}
   .hero__media{max-width:640px}
   .split__media{max-width:520px}
