@@ -15,9 +15,9 @@ wirtschafts_id: DE466130667-00001
 google_profil: https://maps.google.com/?cid=3146827281369196117
 
 # Adresse der fertigen Website (ohne / am Ende). Nach dem Domainkauf hier ändern.
-website_url: https://hakiadoud.github.io/bassem-reinigung
+website_url: https://bassem-reinigung.de
 # Erst auf "true" stellen, wenn die Website mit eigener Domain live ist.
-suchmaschinen_erlauben: false
+suchmaschinen_erlauben: true
 
 oeffnungszeiten:
   - tage: mo-fr
