@@ -13,10 +13,10 @@ ui:
   anrufen: Telefon bike
   whatsapp: WhatsApp
   email: E-name
-  whatsapp_nachricht: Silav Bassem Reinigung, ez dixwazim li ser karûbarê paqijkirinê agahî bistînim.
+  whatsapp_nachricht: "Silav Bassem Reinigung, ez dixwazim bê ti mecbûriyetê agahî bistînim."
   zum_inhalt: Here naverokê
   ort_zeile: Norderstedt û derdor
-  whatsapp_leistung: "Silav Bassem Reinigung, ez bi vê karûbarê re eleqedar im: {leistung}."
+  whatsapp_leistung: "Silav Bassem Reinigung, pirsek min a bê mecbûriyet li ser vê heye: {leistung}."
   alle_orte: Hemû cih
   symbolbild_hinweis: Wêneya nimûne
   tage:
