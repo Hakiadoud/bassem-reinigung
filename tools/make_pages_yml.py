@@ -27,10 +27,8 @@ texte_fields = [
     OBJ("ui", "Kleine Texte (Buttons, Menü)", [
         S("menue", "Menü"), S("schliessen", "Schließen"), S("sprache_waehlen", "Sprache wählen"),
         S("anrufen", "Anrufen"), S("whatsapp", "WhatsApp"), S("email", "E-Mail"),
-        T("whatsapp_nachricht", "Vorausgefüllte WhatsApp-Nachricht"),
         S("zum_inhalt", "Zum Inhalt springen"),
         S("ort_zeile", "Ort in der obersten Leiste"),
-        S("whatsapp_leistung", "WhatsApp-Nachricht pro Leistung ({leistung} = Name der Leistung)"),
         S("alle_orte", "Alle Orte"),
         S("symbolbild_hinweis", "Wort für 'Symbolbild' (Bildbeschreibung)"),
         OBJ("tage", "Wochentage", [S("mo-fr", "Montag–Freitag"), S("sa", "Samstag"), S("so", "Sonntag")]),

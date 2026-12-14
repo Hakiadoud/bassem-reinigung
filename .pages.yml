@@ -192,17 +192,11 @@ content:
     - name: email
       label: E-Mail
       type: string
-    - name: whatsapp_nachricht
-      label: Vorausgefüllte WhatsApp-Nachricht
-      type: text
     - name: zum_inhalt
       label: Zum Inhalt springen
       type: string
     - name: ort_zeile
       label: Ort in der obersten Leiste
-      type: string
-    - name: whatsapp_leistung
-      label: WhatsApp-Nachricht pro Leistung ({leistung} = Name der Leistung)
       type: string
     - name: alle_orte
       label: Alle Orte

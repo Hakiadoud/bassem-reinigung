@@ -1,6 +1,6 @@
 {% from "icons.html" import icon, whatsapp %}
 {% set home = root ~ path_for(lang if seite == "start" else haupt) %}
-{% set wa_link = "https://wa.me/" ~ firma.whatsapp_nummer ~ "?text=" ~ (t.ui.whatsapp_nachricht | urlencode_text) %}
+{% set wa_link = "https://wa.me/" ~ firma.whatsapp_nummer %}
 {% set tel_link = "tel:" ~ firma.telefon_international %}
 <!DOCTYPE html>
 <html lang="{{ lang }}" dir="{{ t.richtung }}">

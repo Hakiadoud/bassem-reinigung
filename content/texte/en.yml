@@ -13,10 +13,8 @@ ui:
   anrufen: Call
   whatsapp: WhatsApp
   email: Email
-  whatsapp_nachricht: "Hello Bassem Reinigung, I'd like some information – no obligation."
   zum_inhalt: Skip to content
   ort_zeile: Norderstedt & surrounding area
-  whatsapp_leistung: "Hello Bassem Reinigung, I have a question (no obligation) about: {leistung}."
   alle_orte: All areas
   symbolbild_hinweis: Illustrative image
   tage:

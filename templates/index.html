@@ -42,7 +42,7 @@
       <h1 class="hero__title">{{ t.hero.titel }}<span class="spark" aria-hidden="true">{{ icon("stern") }}</span></h1>
       <p class="hero__lead">{{ t.hero.text }}</p>
       <div class="hero__cta">
-        <a class="btn btn--lime btn--lg" href="https://wa.me/{{ firma.whatsapp_nummer }}?text={{ t.ui.whatsapp_nachricht | urlencode_text }}" target="_blank" rel="noopener">{{ whatsapp() }}<span>{{ t.hero.button_haupt }}</span></a>
+        <a class="btn btn--lime btn--lg" href="https://wa.me/{{ firma.whatsapp_nummer }}" target="_blank" rel="noopener">{{ whatsapp() }}<span>{{ t.hero.button_haupt }}</span></a>
         <a class="btn btn--ghost btn--lg" href="tel:{{ firma.telefon_international }}">{{ icon("telefon") }}<span>{{ t.hero.button_zweit }}</span></a>
       </div>
       <ul class="ticks">
@@ -89,7 +89,7 @@
           <ul class="ticks ticks--small">
             {% for p in l.punkte %}<li>{{ icon("check") }}{{ p }}</li>{% endfor %}
           </ul>
-          <a class="card__link" href="https://wa.me/{{ firma.whatsapp_nummer }}?text={{ t.ui.whatsapp_leistung | replace('{leistung}', l.titel) | urlencode_text }}" target="_blank" rel="noopener">{{ t.leistungen_bereich.anfragen }} {{ icon("pfeil", "ico ico--s flip") }}</a>
+          <a class="card__link" href="https://wa.me/{{ firma.whatsapp_nummer }}" target="_blank" rel="noopener">{{ t.leistungen_bereich.anfragen }} {{ icon("pfeil", "ico ico--s flip") }}</a>
         </div>
       </article>
       {% endfor %}
@@ -220,7 +220,7 @@
       <h2>{{ t.kontakt.titel }}</h2>
       <p>{{ t.kontakt.text }}</p>
       <div class="contact__buttons">
-        <a class="btn btn--lime btn--lg" href="https://wa.me/{{ firma.whatsapp_nummer }}?text={{ t.ui.whatsapp_nachricht | urlencode_text }}" target="_blank" rel="noopener">{{ whatsapp() }}<span>{{ t.ui.whatsapp }}</span></a>
+        <a class="btn btn--lime btn--lg" href="https://wa.me/{{ firma.whatsapp_nummer }}" target="_blank" rel="noopener">{{ whatsapp() }}<span>{{ t.ui.whatsapp }}</span></a>
         <a class="btn btn--white btn--lg" href="tel:{{ firma.telefon_international }}">{{ icon("telefon") }}<span dir="ltr">{{ firma.telefon_anzeige }}</span></a>
       </div>
       <a class="contact__mail" href="mailto:{{ firma.email }}">{{ icon("mail") }} {{ firma.email }}</a>

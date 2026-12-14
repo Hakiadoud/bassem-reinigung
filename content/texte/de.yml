@@ -13,10 +13,8 @@ ui:
   anrufen: Anrufen
   whatsapp: WhatsApp
   email: E-Mail
-  whatsapp_nachricht: "Hallo Bassem Reinigung, ich möchte mich unverbindlich informieren."
   zum_inhalt: Zum Inhalt springen
   ort_zeile: Norderstedt & Umgebung
-  whatsapp_leistung: "Hallo Bassem Reinigung, ich habe eine unverbindliche Frage zu: {leistung}."
   alle_orte: Alle Orte
   symbolbild_hinweis: Symbolbild
   tage:

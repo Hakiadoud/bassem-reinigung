@@ -13,10 +13,8 @@ ui:
   anrufen: Arayın
   whatsapp: WhatsApp
   email: E-posta
-  whatsapp_nachricht: "Merhaba Bassem Reinigung, bağlayıcı olmadan bilgi almak istiyorum."
   zum_inhalt: İçeriğe geç
   ort_zeile: Norderstedt ve çevresi
-  whatsapp_leistung: "Merhaba Bassem Reinigung, şu hizmet hakkında bağlayıcı olmayan bir sorum var: {leistung}."
   alle_orte: Tüm bölgeler
   symbolbild_hinweis: Temsili görsel
   tage:

@@ -13,10 +13,8 @@ ui:
   anrufen: Appeler
   whatsapp: WhatsApp
   email: E-mail
-  whatsapp_nachricht: "Bonjour Bassem Reinigung, je souhaite me renseigner sans engagement."
   zum_inhalt: Aller au contenu
   ort_zeile: Norderstedt et environs
-  whatsapp_leistung: "Bonjour Bassem Reinigung, j'ai une question sans engagement concernant : {leistung}."
   alle_orte: Toutes les localités
   symbolbild_hinweis: Image d'illustration
   tage:
